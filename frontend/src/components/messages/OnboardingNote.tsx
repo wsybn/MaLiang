@@ -12,7 +12,7 @@ export function OnboardingNote() {
         </a>{" "}
         ，也可以使用具有 GPT-4 视觉访问权限的 OpenAI API 密钥。{" "}
         <a
-          href="https://github.com/abi/screenshot-to-code/blob/main/Troubleshooting.md"
+          href="https://github.com/wsybn/MaLiang/blob/main/Troubleshooting.md"
           className="inline underline hover:opacity-70"
           target="_blank"
         >

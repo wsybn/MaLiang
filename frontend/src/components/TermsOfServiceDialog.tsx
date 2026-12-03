@@ -64,7 +64,7 @@ const TermsOfServiceDialog: React.FC<{
             {" "}
             也可以在本地运行此开源项目。{" "}
             <a
-              href="https://github.com/abi/screenshot-to-code"
+              href="https://github.com/wsybn/MaLiang"
               target="_blank"
               className="underline"
             >

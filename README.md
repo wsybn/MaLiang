@@ -2,7 +2,7 @@
 
 MaLiang 可以把界面截图转成可编辑的前端代码。上传一张截图，选好目标技术栈，就能在浏览器里对比生成结果，继续用文字修改，最后把代码和资源下载为 ZIP。
 
-项目基于 [abi/screenshot-to-code](https://github.com/abi/screenshot-to-code)，这一版提供简体中文界面和可在本机运行的 Go 后端。模型推理由你配置的服务商完成，使用真实模型时，相关截图与提示词会发送给该服务商，并可能产生费用。
+MaLiang 提供简体中文界面和可在本机运行的 Go 后端。模型推理由你配置的服务商完成，使用真实模型时，相关截图与提示词会发送给该服务商，并可能产生费用。
 
 ## 第一次运行
 
@@ -80,4 +80,4 @@ docker compose down
 
 ## 许可证
 
-项目沿用 [MIT License](LICENSE)，保留原作者 Abi Raja 的版权声明。容器使用的 Moby seccomp 配置另附 [Apache License 2.0](backend/docker/LICENSE.moby-profiles)。
+项目采用 [MIT License](LICENSE)。容器使用的 Moby seccomp 配置另附 [Apache License 2.0](backend/docker/LICENSE.moby-profiles)。
