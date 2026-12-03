@@ -1,0 +1,18 @@
+[
+  {
+    "input": "https://unpkg.com/@babel/standalone/babel.min.js",
+    "want": "https://unpkg.com/@babel/standalone@7.25.6/babel.min.js"
+  },
+  {
+    "input": "https://cdn.jsdelivr.net/npm/@babel/standalone@7.26.2/babel.js",
+    "want": "https://unpkg.com/@babel/standalone@7.25.6/babel.min.js"
+  },
+  {
+    "input": "https://example.test/babel.min.js",
+    "want": "https://example.test/babel.min.js"
+  },
+  {
+    "input": "https://unpkg.com/@babel/standalone@7.25.6/babel.min.js",
+    "want": "https://unpkg.com/@babel/standalone@7.25.6/babel.min.js"
+  }
+]

@@ -1,0 +1,79 @@
+{
+  "$defs": {
+    "AssetDetection": {
+      "description": "One schema-constrained answer, correlated by our stable request ID.",
+      "properties": {
+        "request_id": {
+          "description": "The unchanged request_id from the corresponding input request.",
+          "title": "Request Id",
+          "type": "string"
+        },
+        "image_index": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "1-based source image number containing the requested asset, or null when the exact asset is absent, ambiguous, or cannot be isolated.",
+          "title": "Image Index"
+        },
+        "box_2d": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "number"
+              },
+              "maxItems": 4,
+              "minItems": 4,
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Tight [ymin, xmin, ymax, xmax] bounds normalized to 0-1000, or null when image_index is null.",
+          "title": "Box 2D"
+        },
+        "label": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "A short label that distinguishes this occurrence from lookalikes, or null when the asset was not found.",
+          "title": "Label"
+        }
+      },
+      "required": [
+        "request_id",
+        "image_index",
+        "box_2d",
+        "label"
+      ],
+      "title": "AssetDetection",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "detections": {
+      "description": "Exactly one detection for every requested request_id.",
+      "items": {
+        "$ref": "#/$defs/AssetDetection"
+      },
+      "maxItems": 25,
+      "title": "Detections",
+      "type": "array"
+    }
+  },
+  "required": [
+    "detections"
+  ],
+  "title": "AssetDetectionBatch",
+  "type": "object"
+}

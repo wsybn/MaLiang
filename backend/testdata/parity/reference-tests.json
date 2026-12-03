@@ -1,0 +1,385 @@
+{
+  "codegen.test_utils": [
+    "TestUtils::test_doctype_text",
+    "TestUtils::test_extract_html_content_some_explanation_before",
+    "TestUtils::test_extract_html_content_with_html_tags",
+    "TestUtils::test_extract_html_content_with_multiple_html_tags",
+    "TestUtils::test_extract_html_content_with_partial_html_tags",
+    "TestUtils::test_extract_html_content_without_html_tags",
+    "TestUtils::test_markdown_tags"
+  ],
+  "tests.test_agent_engine": [
+    "test_asset_extraction_is_only_offered_for_still_image_inputs[data:image/png;base64,aW1hZ2U=-expected_images0-True]",
+    "test_asset_extraction_is_only_offered_for_still_image_inputs[data:video/mp4;base64,dmlkZW8=-expected_images1-False]",
+    "test_asset_extraction_is_only_offered_for_still_image_inputs[data:video/webm;base64,dmlkZW8=-expected_images2-False]"
+  ],
+  "tests.test_agent_runs": [
+    "test_disabled_recorder_writes_nothing",
+    "test_run_start_creates_events_and_db_row",
+    "test_full_run_records_events_costs_and_totals",
+    "test_unpriced_model_flags_and_null_cost",
+    "test_gemini_none_usage_is_tolerated",
+    "test_failed_run_and_idempotent_run_end",
+    "test_asset_snapshot_copies_local_and_rewrites",
+    "test_asset_snapshot_downloads_remote_images",
+    "test_asset_snapshot_catches_urls_in_js_strings",
+    "test_engine_records_full_run",
+    "test_engine_aborts_over_budget_run",
+    "test_engine_allows_final_turn_over_budget",
+    "test_eval_runner_does_not_retry_budget_abort",
+    "test_engine_fails_empty_output_runs",
+    "test_engine_records_failed_run_and_reraises",
+    "test_list_and_detail_routes",
+    "test_detail_route_rejects_bad_ids",
+    "test_output_and_asset_routes",
+    "test_prune_removes_old_runs_and_keeps_index",
+    "test_prompt_reports_prune_skips_agent_runs",
+    "test_tool_replicate_outputs_saved_when_logging",
+    "test_tool_asset_downloads_disabled_without_logging",
+    "test_tool_asset_scheduling_without_event_loop_is_safe",
+    "test_recorder_survives_internal_errors",
+    "test_agent_runs_directory_under_logs_path"
+  ],
+  "tests.test_agent_tool_runtime": [
+    "test_edit_file_returns_structured_result_with_diff",
+    "test_execute_edit_file_uses_updated_result_shape",
+    "test_save_assets_promotes_temporary_asset_id",
+    "test_extract_assets_requires_gemini_api_key",
+    "test_extract_assets_returns_error_when_extraction_raises",
+    "test_extract_assets_returns_mocked_gemini_assets",
+    "test_extract_assets_partial_success_keeps_found_assets",
+    "test_extract_assets_all_missing_returns_error",
+    "test_screenshot_preview_requires_file_content",
+    "test_screenshot_preview_returns_image_part",
+    "test_screenshot_preview_reports_capture_failure"
+  ],
+  "tests.test_agent_tools": [
+    "test_canonical_tool_definitions_include_generate_images_when_enabled",
+    "test_canonical_tool_definitions_use_plural_batch_image_tool_names",
+    "test_canonical_tool_definitions_exclude_generate_images_when_disabled",
+    "test_edit_file_tool_description_matches_runtime_output_shape",
+    "test_canonical_tool_definitions_include_save_assets",
+    "test_save_assets_tool_input_summary_uses_asset_ids",
+    "test_canonical_tool_definitions_include_extract_assets",
+    "test_canonical_tool_definitions_exclude_extract_assets_when_disabled",
+    "test_provider_session_excludes_extract_assets_without_gemini_key",
+    "test_provider_session_includes_extract_assets_with_gemini_key",
+    "test_provider_session_excludes_extract_assets_when_user_disables_it",
+    "test_provider_session_excludes_screenshot_preview_when_chromium_unavailable",
+    "test_provider_session_includes_screenshot_preview_when_chromium_available",
+    "test_extract_assets_tool_input_summary_uses_asset_descriptions",
+    "test_canonical_tool_definitions_include_screenshot_preview",
+    "test_canonical_tool_definitions_exclude_screenshot_preview_when_disabled",
+    "test_canonical_tool_definitions_include_batched_edit_images",
+    "test_canonical_tool_definitions_exclude_edit_images_when_disabled",
+    "test_edit_images_tool_input_summary_preserves_edit_and_image_order"
+  ],
+  "tests.test_anthropic_many_image_limit": [
+    "test_initial_request_uses_stricter_limit_only_above_twenty_images[20-2100]",
+    "test_initial_request_uses_stricter_limit_only_above_twenty_images[21-2000]",
+    "test_crossing_limit_with_tool_images_resizes_history_and_future_images"
+  ],
+  "tests.test_anthropic_provider_config": [
+    "test_claude_opus_5_effort_variants_map_to_same_api_model",
+    "test_claude_opus_4_8_effort_variants_map_to_same_api_model",
+    "test_claude_fable_5_effort_variants_map_to_same_api_model"
+  ],
+  "tests.test_asset_extraction": [
+    "test_batches_assets_with_schema_config_and_maps_out_of_order_response",
+    "test_chunks_at_cookbook_25_object_cap_with_stable_global_ids",
+    "test_maps_duplicate_instances_missing_items_and_original_source_numbers",
+    "test_exif_orientation_is_identical_for_gemini_and_crop_source",
+    "test_normalizes_documented_heif_input_to_shared_png_pixels",
+    "test_semantically_normalizes_or_rejects_boxes_before_crop",
+    "test_does_not_fallback_to_regex_parsing_for_fenced_free_form_json",
+    "test_rejects_unsupported_or_undecodable_inputs_before_client_creation"
+  ],
+  "tests.test_asset_extraction_benchmark": [
+    "test_live_benchmark_fixture_covers_required_asset_cases",
+    "test_box_iou_reports_exact_partial_and_disjoint_boxes"
+  ],
+  "tests.test_babel_cdn": [
+    "test_rewrites_unversioned_unpkg",
+    "test_rewrites_versioned_and_jsdelivr_and_nonmin",
+    "test_leaves_other_cdns_untouched",
+    "test_idempotent_on_pinned_url"
+  ],
+  "tests.test_batching": [
+    "test_process_tasks_batches_replicate_calls",
+    "test_remove_backgrounds_batches_calls",
+    "test_remove_backgrounds_accepts_data_urls",
+    "test_remove_backgrounds_converts_localhost_asset_url_to_data_url",
+    "test_edit_images_batches_independent_edits_and_preserves_order"
+  ],
+  "tests.test_capabilities": [
+    "test_capabilities_reports_screenshot_preview_available",
+    "test_capabilities_reports_screenshot_preview_unavailable"
+  ],
+  "tests.test_codegen_utils": [
+    "test_extract_html_content_from_wrapped_file_tag"
+  ],
+  "tests.test_design_systems": [
+    "test_design_system_crud_persists_to_backend_file"
+  ],
+  "tests.test_eval_runner": [
+    "test_normalize_local_asset_urls_rewrites_to_base",
+    "test_normalize_local_asset_urls_leaves_public_urls_untouched"
+  ],
+  "tests.test_eval_sessions": [
+    "test_migration_upgrades_legacy_db",
+    "test_create_and_activate_single_active_invariant",
+    "test_resolve_session_for_run",
+    "test_recorder_eval_columns_and_websocket_sha",
+    "test_completed_eval_inputs",
+    "test_session_matrix",
+    "test_session_matrix_text_set",
+    "test_session_matrix_missing_set",
+    "test_run_evals_threads_set_and_session",
+    "test_count_pending_eval_tasks_with_set",
+    "test_session_matrix_default_models"
+  ],
+  "tests.test_eval_sets": [
+    "test_list_set_images_bootstraps_manifest_with_hashes",
+    "test_hash_cache_reused_and_invalidated",
+    "test_deleted_files_pruned_from_manifest",
+    "test_list_sets_and_get_set",
+    "test_set_name_validation",
+    "test_text_set_kind_and_briefs",
+    "test_text_set_invalid_brief_id_rejected",
+    "test_text_set_runner_flow",
+    "test_image_path_resolution_and_route_guards"
+  ],
+  "tests.test_evals_openai_input_compare": [
+    "test_compare_openai_inputs_for_evals_returns_first_difference",
+    "test_compare_openai_inputs_for_evals_rejects_invalid_json"
+  ],
+  "tests.test_export": [
+    "test_export_code_rewrites_data_url_images_into_zip_assets",
+    "test_export_code_rewrites_script_image_urls_into_zip_assets",
+    "test_export_code_returns_zip_with_index_when_no_assets"
+  ],
+  "tests.test_gemini_provider_config": [
+    "test_gemini_3_6_flash_thinking_variants_map_to_same_api_model"
+  ],
+  "tests.test_gemini_provider_session": [
+    "test_gemini_provider_appends_multimodal_function_response_parts"
+  ],
+  "tests.test_image_generation_replicate": [
+    "test_extract_output_url_from_string",
+    "test_extract_output_url_from_dict",
+    "test_extract_output_url_from_list",
+    "test_extract_output_url_from_list_item_dict",
+    "test_extract_output_url_invalid_raises",
+    "test_call_replicate_uses_default_z_image_model",
+    "test_call_replicate_can_use_flux_model",
+    "test_remove_background_uses_version_and_normalizes_output",
+    "test_edit_image_uses_pruna_model_and_normalizes_output"
+  ],
+  "tests.test_local_assets": [
+    "test_converts_localhost_asset_to_data_url",
+    "test_passes_through_external_urls",
+    "test_passes_through_existing_data_urls",
+    "test_missing_file_is_left_unchanged",
+    "test_path_traversal_is_refused"
+  ],
+  "tests.test_model_selection": [
+    "TestModelSelectionAllKeys::test_gemini_anthropic_create",
+    "TestModelSelectionAllKeys::test_gemini_anthropic_create_image",
+    "TestModelSelectionAllKeys::test_gemini_anthropic_update_text",
+    "TestModelSelectionAllKeys::test_gemini_anthropic_update",
+    "TestModelSelectionAllKeys::test_video_create_prefers_gemini_minimal_then_3_1_high",
+    "TestModelSelectionAllKeys::test_video_update_prefers_gemini_minimal_then_3_1_high",
+    "TestModelSelectionOpenAIAnthropic::test_openai_anthropic",
+    "TestModelSelectionAnthropicOnly::test_anthropic_only",
+    "TestModelSelectionOpenAIOnly::test_openai_only",
+    "TestModelSelectionNoKeys::test_no_keys_raises_error",
+    "test_deepseek_endpoint_selection[create-https://api.deepseek.com-True]",
+    "test_deepseek_endpoint_selection[create-https://API.DEEPSEEK.COM:443/v1/-True]",
+    "test_deepseek_endpoint_selection[create-https://relay.example/deepseek/v1/-True]",
+    "test_deepseek_endpoint_selection[create-https://relay.example/other/v1-False]",
+    "test_deepseek_endpoint_selection[create-https://api.deepseek.com.example/v1-False]",
+    "test_deepseek_endpoint_selection[create-https://api.openai.com/v1-False]",
+    "test_deepseek_endpoint_selection[create-None-False]",
+    "test_deepseek_endpoint_selection[update-https://api.deepseek.com-True]",
+    "test_deepseek_endpoint_selection[update-https://API.DEEPSEEK.COM:443/v1/-True]",
+    "test_deepseek_endpoint_selection[update-https://relay.example/deepseek/v1/-True]",
+    "test_deepseek_endpoint_selection[update-https://relay.example/other/v1-False]",
+    "test_deepseek_endpoint_selection[update-https://api.deepseek.com.example/v1-False]",
+    "test_deepseek_endpoint_selection[update-https://api.openai.com/v1-False]",
+    "test_deepseek_endpoint_selection[update-None-False]",
+    "test_deepseek_only_replaces_openai_slots"
+  ],
+  "tests.test_openai_input_compare": [
+    "test_compare_openai_inputs_returns_none_for_identical_inputs",
+    "test_compare_openai_inputs_finds_first_different_block_and_field",
+    "test_compare_openai_inputs_accepts_raw_input_arrays"
+  ],
+  "tests.test_openai_provider_session": [
+    "test_openai_provider_session_omits_prompt_cache_key_across_turns[Llm.GPT_5_5_XHIGH-gpt-5.5]",
+    "test_openai_provider_session_omits_prompt_cache_key_across_turns[Llm.DEEPSEEK_FLASH-deepseek-flash]",
+    "test_openai_provider_session_omits_prompt_cache_key_for_all_prompts",
+    "test_openai_provider_session_uses_gpt_5_4_none_reasoning_effort",
+    "test_openai_provider_session_uses_gpt_5_4_high_reasoning_effort",
+    "test_openai_provider_session_uses_gpt_5_5_reasoning_effort[Llm.GPT_5_5_NONE-none]",
+    "test_openai_provider_session_uses_gpt_5_5_reasoning_effort[Llm.GPT_5_5_LOW-low]",
+    "test_openai_provider_session_uses_gpt_5_5_reasoning_effort[Llm.GPT_5_5_MEDIUM-medium]",
+    "test_openai_provider_session_uses_gpt_5_5_reasoning_effort[Llm.GPT_5_5_HIGH-high]",
+    "test_openai_provider_session_uses_gpt_5_5_reasoning_effort[Llm.GPT_5_5_XHIGH-xhigh]",
+    "test_openai_provider_session_uses_gpt_5_6_sol_reasoning_effort[Llm.GPT_5_6_SOL_NONE-none]",
+    "test_openai_provider_session_uses_gpt_5_6_sol_reasoning_effort[Llm.GPT_5_6_SOL_LOW-low]",
+    "test_openai_provider_session_uses_gpt_5_6_sol_reasoning_effort[Llm.GPT_5_6_SOL_MEDIUM-medium]",
+    "test_openai_provider_session_uses_gpt_5_6_sol_reasoning_effort[Llm.GPT_5_6_SOL_HIGH-high]",
+    "test_openai_provider_session_uses_gpt_5_6_sol_reasoning_effort[Llm.GPT_5_6_SOL_XHIGH-xhigh]",
+    "test_openai_provider_session_uses_gpt_5_6_sol_reasoning_effort[Llm.GPT_5_6_SOL_MAX-max]",
+    "test_openai_provider_session_uses_gpt_5_6_terra_low_reasoning_effort",
+    "test_openai_provider_session_uses_original_image_detail_for_gpt_5_5",
+    "test_openai_provider_session_keeps_high_image_detail_for_non_gpt_5_5",
+    "test_gpt_6_1_sol_downscales_images_over_patch_limit",
+    "test_images_under_patch_limit_and_other_models_are_untouched",
+    "test_gpt_6_1_sol_fits_images_off_the_event_loop"
+  ],
+  "tests.test_openai_reasoning_parser": [
+    "test_reasoning_summary_part_skipped_after_summary_delta",
+    "test_reasoning_summary_part_added_and_done_emits_once",
+    "test_convert_image_url_defaults_to_high_detail",
+    "test_convert_image_url_uses_provider_detail_over_explicit_detail"
+  ],
+  "tests.test_parameter_extraction_stage": [
+    "test_asset_extraction_preference_defaults_on_and_supports_opt_out[None-True]",
+    "test_asset_extraction_preference_defaults_on_and_supports_opt_out[False-False]",
+    "test_asset_extraction_preference_defaults_on_and_supports_opt_out[True-True]",
+    "test_extracts_gemini_api_key_from_settings_dialog",
+    "test_extracts_gemini_api_key_from_env_when_not_in_request",
+    "test_extracts_replicate_api_key_from_settings_dialog",
+    "test_extracts_replicate_api_key_from_env_when_not_in_request",
+    "test_extracts_design_system_from_request"
+  ],
+  "tests.test_prompt_reports": [
+    "test_record_request_writes_json_report",
+    "test_record_usage_updates_report_with_cost",
+    "test_each_turn_writes_a_new_report",
+    "test_disabled_logger_writes_nothing",
+    "test_to_serializable_uses_standard_base64_for_gemini_inline_bytes",
+    "test_to_serializable_handles_bytes_and_pydantic_like_objects",
+    "test_list_prompt_reports_returns_metadata_and_total_size",
+    "test_list_prompt_reports_cost_is_none_without_usage",
+    "test_get_prompt_report_content_round_trips",
+    "test_get_prompt_report_content_rejects_unsafe_filenames",
+    "test_prune_deletes_only_old_reports_and_legacy_artifacts"
+  ],
+  "tests.test_prompt_summary": [
+    "test_format_prompt_summary",
+    "test_print_prompt_summary",
+    "test_print_prompt_summary_long_content",
+    "test_format_prompt_summary_no_truncate",
+    "test_print_prompt_summary_no_truncate",
+    "test_format_prompt_preview_collapses_long_content",
+    "test_print_prompt_preview"
+  ],
+  "tests.test_prompts": [
+    "TestCreatePrompt::test_plan_create_uses_create_from_input",
+    "TestCreatePrompt::test_create_prompt_includes_design_system",
+    "TestCreatePrompt::test_image_mode_create_requires_edit_images_for_upscaling",
+    "TestCreatePrompt::test_plan_update_with_history_uses_history_strategy",
+    "TestCreatePrompt::test_plan_update_without_history_uses_file_snapshot_strategy",
+    "TestCreatePrompt::test_image_mode_create_single_image",
+    "TestCreatePrompt::test_image_mode_create_with_image_generation_disabled",
+    "TestCreatePrompt::test_image_mode_update_with_history",
+    "TestCreatePrompt::test_update_history_with_image_generation_disabled",
+    "TestCreatePrompt::test_text_mode_create_generation",
+    "TestCreatePrompt::test_text_mode_update_with_history",
+    "TestCreatePrompt::test_video_mode_basic_prompt_creation",
+    "TestCreatePrompt::test_create_raises_on_unsupported_input_mode",
+    "TestCreatePrompt::test_image_mode_update_with_single_image_in_history",
+    "TestCreatePrompt::test_image_mode_update_with_multiple_images_in_history",
+    "TestCreatePrompt::test_update_with_empty_images_arrays",
+    "TestCreatePrompt::test_update_bootstraps_from_file_state_when_history_is_empty",
+    "TestCreatePrompt::test_update_requires_history_or_file_state",
+    "TestCreatePrompt::test_update_history_requires_user_message"
+  ],
+  "tests.test_request_parsing": [
+    "test_parse_prompt_content_with_valid_data",
+    "test_parse_prompt_content_filters_invalid_media_types",
+    "test_parse_prompt_content_defaults_for_invalid_payload",
+    "test_parse_prompt_history_with_valid_entries",
+    "test_parse_prompt_history_filters_invalid_items",
+    "test_parse_prompt_history_defaults_for_invalid_payload"
+  ],
+  "tests.test_screenshot": [
+    "TestNormalizeUrl::test_url_without_protocol",
+    "TestNormalizeUrl::test_url_with_http_protocol",
+    "TestNormalizeUrl::test_url_with_https_protocol",
+    "TestNormalizeUrl::test_url_with_path_and_params",
+    "TestNormalizeUrl::test_url_with_whitespace",
+    "TestNormalizeUrl::test_invalid_protocols",
+    "TestNormalizeUrl::test_localhost_urls",
+    "TestNormalizeUrl::test_ip_address_urls",
+    "TestNormalizeUrl::test_complex_urls"
+  ],
+  "tests.test_start": [
+    "test_find_available_port_skips_bound_port"
+  ],
+  "tests.test_status_broadcast": [
+    "test_video_update_broadcasts_two_variants",
+    "test_image_update_broadcasts_two_variants"
+  ],
+  "tests.test_token_usage": [
+    "TestAccumulate::test_sums_all_fields",
+    "TestAccumulate::test_accumulate_zero_is_noop",
+    "TestAccumulate::test_multiple_accumulations",
+    "TestCost::test_basic_cost",
+    "TestCost::test_zero_tokens_zero_cost",
+    "TestCost::test_cache_heavy_scenario",
+    "TestCost::test_anthropic_with_cache_write",
+    "TestCacheHitRate::test_zero_total_input_is_zero_percent",
+    "TestCacheHitRate::test_cache_hit_rate_without_cache_write",
+    "TestCacheHitRate::test_cache_hit_rate_includes_cache_write_in_denominator",
+    "TestGeminiExtract::test_normal_response",
+    "TestGeminiExtract::test_no_cache",
+    "TestGeminiExtract::test_no_usage_metadata_returns_none",
+    "TestGeminiExtract::test_none_subfields_default_to_zero",
+    "TestOpenAIExtract::test_normal_response",
+    "TestOpenAIExtract::test_no_cache",
+    "TestOpenAIExtract::test_no_usage_returns_empty",
+    "TestOpenAIExtract::test_no_input_tokens_details",
+    "TestAnthropicExtract::test_normal_response",
+    "TestAnthropicExtract::test_no_cache",
+    "TestAnthropicExtract::test_no_usage_returns_empty",
+    "TestModelPricing::test_known_models_have_pricing",
+    "TestModelPricing::test_unknown_model_returns_none",
+    "TestModelPricing::test_anthropic_has_cache_write_rate",
+    "TestModelPricing::test_openai_gemini_no_cache_write"
+  ],
+  "tests.test_tool_image_outputs": [
+    "test_multimodal_part_enforces_source_invariant",
+    "test_anthropic_url_for_public_processes_local_bytes",
+    "test_anthropic_error_drops_images",
+    "test_openai_url_for_public_dataurl_for_local_with_detail",
+    "test_gemini_inlines_local_bytes_and_fetches_public_url",
+    "test_generate_images_emits_url_parts",
+    "test_generate_images_does_not_fallback_to_openai_key",
+    "test_generate_images_uses_replicate_key_from_settings",
+    "test_edit_images_summary_preserves_full_prompt_and_source_urls",
+    "test_edit_images_error_summary_preserves_full_prompt_and_source_urls",
+    "test_edit_images_uses_replicate_key_from_settings",
+    "test_save_assets_emits_byte_parts"
+  ],
+  "tests.test_update_from_file_snapshot": [
+    "test_snapshot_prompt_prefers_full_text_over_display_text",
+    "test_snapshot_prompt_falls_back_to_display_text",
+    "test_parse_prompt_content_ignores_blank_full_text"
+  ],
+  "tests.test_uploaded_assets": [
+    "test_persist_data_url_as_temporary_asset_writes_tmp_file_and_returns_asset_id",
+    "test_promote_temporary_asset_id_returns_permanent_url",
+    "test_persist_data_url_as_asset_finalizes_without_temp_staging",
+    "test_persist_data_url_as_asset_rejects_non_image",
+    "test_append_uploaded_asset_ids_to_prompt_keeps_image_and_adds_id"
+  ],
+  "tests.test_websocket_communicator": [
+    "test_send_message_ignores_already_completed_websocket",
+    "test_receive_params_marks_websocket_closed_on_disconnect",
+    "test_close_ignores_already_completed_websocket",
+    "test_throw_error_ignores_already_completed_websocket"
+  ]
+}

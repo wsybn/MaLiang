@@ -1,0 +1,804 @@
+[
+  {
+    "method": "GET",
+    "path": "/",
+    "body": null,
+    "query": {},
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "expected": "<h3>Your backend is running correctly. Please open the front-end URL (default is http://localhost:5173) to use screenshot-to-code.</h3>"
+  },
+  {
+    "method": "GET",
+    "path": "/api/capabilities",
+    "body": null,
+    "query": {},
+    "status": 200,
+    "type": "application/json",
+    "expected": {
+      "screenshot_preview": false
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/api/design-systems",
+    "body": null,
+    "query": {},
+    "status": 200,
+    "type": "application/json",
+    "expected": []
+  },
+  {
+    "method": "GET",
+    "path": "/eval_input_files",
+    "body": null,
+    "query": {},
+    "status": 200,
+    "type": "application/json",
+    "expected": [
+      {
+        "name": "screen.png",
+        "path": "$ROOT/evals/inputs/screen.png"
+      }
+    ]
+  },
+  {
+    "method": "GET",
+    "path": "/evals",
+    "body": null,
+    "query": {},
+    "status": 422,
+    "type": "application/json",
+    "expected": {
+      "detail": [
+        {
+          "type": "missing",
+          "loc": [
+            "query",
+            "folder"
+          ],
+          "msg": "Field required",
+          "input": null
+        }
+      ]
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/models",
+    "body": null,
+    "query": {},
+    "status": 200,
+    "type": "application/json",
+    "expected": {
+      "models": [
+        "deepseek-flash",
+        "gpt-5.4-mini (low thinking)",
+        "gpt-5.4-2026-03-05 (no thinking)",
+        "gpt-5.4-2026-03-05 (low thinking)",
+        "gpt-5.4-2026-03-05 (medium thinking)",
+        "gpt-5.4-2026-03-05 (high thinking)",
+        "gpt-5.4-2026-03-05 (xhigh thinking)",
+        "gpt-5.5 (no thinking)",
+        "gpt-5.5 (low thinking)",
+        "gpt-5.5 (medium thinking)",
+        "gpt-5.5 (high thinking)",
+        "gpt-5.5 (xhigh thinking)",
+        "gpt-5.6-sol (no thinking)",
+        "gpt-5.6-sol (low thinking)",
+        "gpt-5.6-sol (medium thinking)",
+        "gpt-5.6-sol (high thinking)",
+        "gpt-5.6-sol (xhigh thinking)",
+        "gpt-5.6-sol (max thinking)",
+        "gpt-5.6-terra (low thinking)",
+        "gpt-6.1-sol (low thinking)",
+        "gpt-6.1-sol (medium thinking)",
+        "gpt-6.1-sol (high thinking)",
+        "gpt-6.1-sol (xhigh thinking)",
+        "gpt-6.1-sol (max thinking)",
+        "claude-sonnet-4-6",
+        "claude-opus-5-5 (low effort)",
+        "claude-opus-5-5 (medium effort)",
+        "claude-opus-5-5 (high effort)",
+        "claude-opus-5-5 (xhigh effort)",
+        "claude-opus-5-5 (max effort)",
+        "claude-opus-5 (low effort)",
+        "claude-opus-5 (medium effort)",
+        "claude-opus-5 (high effort)",
+        "claude-opus-5 (xhigh effort)",
+        "claude-opus-5 (max effort)",
+        "claude-opus-4-8 (low effort)",
+        "claude-opus-4-8 (medium effort)",
+        "claude-opus-4-8 (high effort)",
+        "claude-opus-4-8 (xhigh effort)",
+        "claude-opus-4-8 (max effort)",
+        "claude-fable-5 (low effort)",
+        "claude-fable-5 (medium effort)",
+        "claude-fable-5 (high effort)",
+        "claude-fable-5 (xhigh effort)",
+        "claude-fable-5 (max effort)",
+        "gemini-3-flash-preview (high thinking)",
+        "gemini-3-flash-preview (minimal thinking)",
+        "gemini-3.1-pro-preview (high thinking)",
+        "gemini-3.1-pro-preview (medium thinking)",
+        "gemini-3.1-pro-preview (low thinking)",
+        "gemini-3.5-flash (high thinking)",
+        "gemini-3.5-flash (medium thinking)",
+        "gemini-3.5-flash (low thinking)",
+        "gemini-3.5-flash (minimal thinking)",
+        "gemini-3.6-flash (high thinking)",
+        "gemini-3.6-flash (medium thinking)",
+        "gemini-3.6-flash (low thinking)",
+        "gemini-3.6-flash (minimal thinking)"
+      ],
+      "stacks": [
+        "html_css",
+        "html_tailwind",
+        "react_tailwind",
+        "bootstrap",
+        "ionic_tailwind",
+        "vue_tailwind"
+      ]
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/best-of-n-evals",
+    "body": null,
+    "query": {},
+    "status": 500,
+    "type": "text/plain; charset=utf-8",
+    "expected": "Internal Server Error"
+  },
+  {
+    "method": "GET",
+    "path": "/output_folders",
+    "body": null,
+    "query": {},
+    "status": 200,
+    "type": "application/json",
+    "expected": [
+      {
+        "name": "round",
+        "path": "$ROOT/evals/results/round",
+        "modified_time": "$mtime"
+      }
+    ]
+  },
+  {
+    "method": "GET",
+    "path": "/agent-runs",
+    "body": null,
+    "query": {},
+    "status": 200,
+    "type": "application/json",
+    "expected": {
+      "runs": [],
+      "total_size_bytes": 0,
+      "runs_directory": "$ROOT/run_logs/agent_runs"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/prompt-reports",
+    "body": null,
+    "query": {},
+    "status": 200,
+    "type": "application/json",
+    "expected": {
+      "reports": [],
+      "total_size_bytes": 0,
+      "reports_directory": "$ROOT/run_logs/prompt_reports"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/prompt-reports/content",
+    "body": null,
+    "query": {},
+    "status": 422,
+    "type": "application/json",
+    "expected": {
+      "detail": [
+        {
+          "type": "missing",
+          "loc": [
+            "query",
+            "filename"
+          ],
+          "msg": "Field required",
+          "input": null
+        }
+      ]
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/eval-sets",
+    "body": null,
+    "query": {},
+    "status": 200,
+    "type": "application/json",
+    "expected": [
+      {
+        "name": "demo",
+        "display_name": "Demo",
+        "created_at": "2020-01-01T00:00:00",
+        "notes": "",
+        "image_count": 1,
+        "kind": "image"
+      }
+    ]
+  },
+  {
+    "method": "GET",
+    "path": "/eval-sets/demo",
+    "body": null,
+    "query": {},
+    "status": 200,
+    "type": "application/json",
+    "expected": {
+      "name": "demo",
+      "display_name": "Demo",
+      "created_at": "2020-01-01T00:00:00",
+      "notes": "",
+      "image_count": 1,
+      "kind": "image",
+      "images": [
+        {
+          "filename": "screen.png",
+          "sha256": "093267f93b908c67e1c4843ef0fbb021e21b2504cddb46d1a62fd81c4627fa09",
+          "size_bytes": 98,
+          "tags": []
+        }
+      ],
+      "briefs": []
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/eval-sets/demo/images/screen.png",
+    "body": null,
+    "query": {},
+    "status": 200,
+    "type": "image/png",
+    "expected": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAICAIAAAB/FOjAAAAAKUlEQVR4nGPUD+xnIAUwkaSagYGBBc46lTcRU9psUj6lNtBeAyPNQwkASTQFLyiWkD4AAAAASUVORK5CYII="
+  },
+  {
+    "method": "GET",
+    "path": "/eval-sets/missing",
+    "body": null,
+    "query": {},
+    "status": 404,
+    "type": "application/json",
+    "expected": {
+      "detail": "Eval set not found: missing"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/eval-sets/demo/images/missing.png",
+    "body": null,
+    "query": {},
+    "status": 404,
+    "type": "application/json",
+    "expected": {
+      "detail": "Image not found"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/local-assets/screen.png",
+    "body": null,
+    "query": {},
+    "status": 200,
+    "type": "image/png",
+    "expected": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAICAIAAAB/FOjAAAAAKUlEQVR4nGPUD+xnIAUwkaSagYGBBc46lTcRU9psUj6lNtBeAyPNQwkASTQFLyiWkD4AAAAASUVORK5CYII="
+  },
+  {
+    "method": "GET",
+    "path": "/local-assets/missing.png",
+    "body": null,
+    "query": {},
+    "status": 404,
+    "type": "application/json",
+    "expected": {
+      "detail": "Not Found"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/agent-runs/missing",
+    "body": null,
+    "query": {},
+    "status": 400,
+    "type": "application/json",
+    "expected": {
+      "detail": "Invalid run id"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/agent-runs/missing/output",
+    "body": null,
+    "query": {},
+    "status": 400,
+    "type": "application/json",
+    "expected": {
+      "detail": "Invalid run id"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/agent-runs/missing/assets/a.png",
+    "body": null,
+    "query": {},
+    "status": 400,
+    "type": "application/json",
+    "expected": {
+      "detail": "Invalid run id"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/evals",
+    "body": null,
+    "query": {
+      "folder": "$ROOT/evals/results/round"
+    },
+    "status": 200,
+    "type": "application/json",
+    "expected": [
+      {
+        "input": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAICAIAAAB/FOjAAAAAKUlEQVR4nGPUD+xnIAUwkaSagYGBBc46lTcRU9psUj6lNtBeAyPNQwkASTQFLyiWkD4AAAAASUVORK5CYII=",
+        "outputs": [
+          "<p>baseline</p>"
+        ]
+      }
+    ]
+  },
+  {
+    "method": "GET",
+    "path": "/best-of-n-evals",
+    "body": null,
+    "query": {
+      "folder1": "$ROOT/evals/results/round"
+    },
+    "status": 200,
+    "type": "application/json",
+    "expected": {
+      "evals": [
+        {
+          "input": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAICAIAAAB/FOjAAAAAKUlEQVR4nGPUD+xnIAUwkaSagYGBBc46lTcRU9psUj6lNtBeAyPNQwkASTQFLyiWkD4AAAAASUVORK5CYII=",
+          "outputs": [
+            "<p>baseline</p>"
+          ]
+        }
+      ],
+      "folder_names": [
+        "round"
+      ]
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/evals",
+    "body": null,
+    "query": {
+      "folder": ""
+    },
+    "status": 400,
+    "type": "application/json",
+    "expected": {
+      "detail": "Folder path is required"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/api/screenshot",
+    "body": {},
+    "query": {},
+    "status": 422,
+    "type": "application/json",
+    "expected": {
+      "detail": [
+        {
+          "type": "missing",
+          "loc": [
+            "body",
+            "url"
+          ],
+          "msg": "Field required",
+          "input": {}
+        },
+        {
+          "type": "missing",
+          "loc": [
+            "body",
+            "apiKey"
+          ],
+          "msg": "Field required",
+          "input": {}
+        }
+      ]
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/api/export",
+    "body": {},
+    "query": {},
+    "status": 422,
+    "type": "application/json",
+    "expected": {
+      "detail": [
+        {
+          "type": "missing",
+          "loc": [
+            "body",
+            "code"
+          ],
+          "msg": "Field required",
+          "input": {}
+        }
+      ]
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/api/design-systems",
+    "body": {},
+    "query": {},
+    "status": 422,
+    "type": "application/json",
+    "expected": {
+      "detail": [
+        {
+          "type": "missing",
+          "loc": [
+            "body",
+            "name"
+          ],
+          "msg": "Field required",
+          "input": {}
+        },
+        {
+          "type": "missing",
+          "loc": [
+            "body",
+            "content"
+          ],
+          "msg": "Field required",
+          "input": {}
+        }
+      ]
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/openai-input-compare",
+    "body": {},
+    "query": {},
+    "status": 422,
+    "type": "application/json",
+    "expected": {
+      "detail": [
+        {
+          "type": "missing",
+          "loc": [
+            "body",
+            "left_json"
+          ],
+          "msg": "Field required",
+          "input": {}
+        },
+        {
+          "type": "missing",
+          "loc": [
+            "body",
+            "right_json"
+          ],
+          "msg": "Field required",
+          "input": {}
+        }
+      ]
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/run_evals",
+    "body": {},
+    "query": {},
+    "status": 422,
+    "type": "application/json",
+    "expected": {
+      "detail": [
+        {
+          "type": "missing",
+          "loc": [
+            "body",
+            "models"
+          ],
+          "msg": "Field required",
+          "input": {}
+        },
+        {
+          "type": "missing",
+          "loc": [
+            "body",
+            "stack"
+          ],
+          "msg": "Field required",
+          "input": {}
+        }
+      ]
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/run_evals_stream",
+    "body": {},
+    "query": {},
+    "status": 422,
+    "type": "application/json",
+    "expected": {
+      "detail": [
+        {
+          "type": "missing",
+          "loc": [
+            "body",
+            "models"
+          ],
+          "msg": "Field required",
+          "input": {}
+        },
+        {
+          "type": "missing",
+          "loc": [
+            "body",
+            "stack"
+          ],
+          "msg": "Field required",
+          "input": {}
+        }
+      ]
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/eval-sessions",
+    "body": {},
+    "query": {},
+    "status": 422,
+    "type": "application/json",
+    "expected": {
+      "detail": [
+        {
+          "type": "missing",
+          "loc": [
+            "body",
+            "eval_set"
+          ],
+          "msg": "Field required",
+          "input": {}
+        }
+      ]
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/api/screenshot",
+    "body": {
+      "url": "ftp://example.test",
+      "apiKey": "fixture"
+    },
+    "query": {},
+    "status": 500,
+    "type": "application/json",
+    "expected": {
+      "detail": "Unsupported protocol: ftp"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/api/design-systems",
+    "body": {
+      "name": " ",
+      "content": "style"
+    },
+    "query": {},
+    "status": 400,
+    "type": "application/json",
+    "expected": {
+      "detail": "Design system name is required"
+    }
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/design-systems/missing",
+    "body": {
+      "name": "A"
+    },
+    "query": {},
+    "status": 404,
+    "type": "application/json",
+    "expected": {
+      "detail": "Design system not found"
+    }
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/design-systems/missing",
+    "body": null,
+    "query": {},
+    "status": 404,
+    "type": "application/json",
+    "expected": {
+      "detail": "Design system not found"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/openai-input-compare",
+    "body": {
+      "left_json": "[{\"role\":\"user\",\"content\":\"one\"}]",
+      "right_json": "[{\"role\":\"user\",\"content\":\"two\"}]"
+    },
+    "query": {},
+    "status": 200,
+    "type": "application/json",
+    "expected": {
+      "common_prefix_items": 0,
+      "left_item_count": 1,
+      "right_item_count": 1,
+      "difference": {
+        "item_index": 0,
+        "path": "input[0].content",
+        "left_summary": "00 role=user content=str chars=3 preview='one'",
+        "right_summary": "00 role=user content=str chars=3 preview='two'",
+        "left_value": "one",
+        "right_value": "two"
+      },
+      "formatted": "OpenAI input comparison\ncommon_prefix_items=0\nleft_item_count=1\nright_item_count=1\nfirst_different_item_index=0\nfirst_different_path=input[0].content\nleft_summary=00 role=user content=str chars=3 preview='one'\nright_summary=00 role=user content=str chars=3 preview='two'\nleft_value=\"one\"\nright_value=\"two\""
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/run_evals",
+    "body": {
+      "models": [],
+      "stack": "html_tailwind"
+    },
+    "query": {},
+    "status": 200,
+    "type": "application/json",
+    "expected": []
+  },
+  {
+    "method": "POST",
+    "path": "/run_evals_stream",
+    "body": {
+      "models": [],
+      "stack": "html_tailwind"
+    },
+    "query": {},
+    "status": 400,
+    "type": "application/json",
+    "expected": {
+      "detail": "At least one model is required"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/agent-runs/prune",
+    "body": {
+      "max_age_days": 7
+    },
+    "query": {},
+    "status": 200,
+    "type": "application/json",
+    "expected": {
+      "deleted_count": 0,
+      "freed_bytes": 0
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/prompt-reports/prune",
+    "body": {
+      "max_age_days": 7
+    },
+    "query": {},
+    "status": 200,
+    "type": "application/json",
+    "expected": {
+      "deleted_count": 0,
+      "freed_bytes": 0
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/eval-sessions",
+    "body": null,
+    "query": {},
+    "status": 200,
+    "type": "application/json",
+    "expected": {
+      "sessions": [],
+      "active_session_id": null
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/eval-sessions/active",
+    "body": null,
+    "query": {},
+    "status": 200,
+    "type": "application/json",
+    "expected": null
+  },
+  {
+    "method": "GET",
+    "path": "/eval-sessions/missing/matrix",
+    "body": null,
+    "query": {},
+    "status": 404,
+    "type": "application/json",
+    "expected": {
+      "detail": "Session not found"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/eval-sessions",
+    "body": {
+      "eval_set": "missing"
+    },
+    "query": {},
+    "status": 404,
+    "type": "application/json",
+    "expected": {
+      "detail": "Eval set not found: missing"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/eval-sessions/missing/activate",
+    "body": null,
+    "query": {},
+    "status": 404,
+    "type": "application/json",
+    "expected": {
+      "detail": "Session not found"
+    }
+  },
+  {
+    "method": "PUT",
+    "path": "/eval-sessions/missing/model-order",
+    "body": {
+      "models": [
+        "X"
+      ]
+    },
+    "query": {},
+    "status": 404,
+    "type": "application/json",
+    "expected": {
+      "detail": "Session not found"
+    }
+  },
+  {
+    "method": "PUT",
+    "path": "/eval-sessions/missing/model-notes",
+    "body": {
+      "model": "X",
+      "notes": "sample"
+    },
+    "query": {},
+    "status": 404,
+    "type": "application/json",
+    "expected": {
+      "detail": "Session not found"
+    }
+  }
+]

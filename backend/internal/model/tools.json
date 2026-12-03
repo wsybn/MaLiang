@@ -1,0 +1,483 @@
+[
+  {
+    "name": "create_file",
+    "description": "Create the main HTML file for the app. Use exactly once to write the full HTML. Returns a success message and file metadata.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "type": "string",
+          "description": "Path for the main HTML file. Use index.html if unsure."
+        },
+        "content": {
+          "type": "string",
+          "description": "Full HTML for the single-file app."
+        }
+      },
+      "required": [
+        "content"
+      ]
+    },
+    "openai_parameters": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Path for the main HTML file. Use index.html if unsure."
+        },
+        "content": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Full HTML for the single-file app."
+        }
+      },
+      "required": [
+        "path",
+        "content"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "edit_file",
+    "description": "Edit the main HTML file using exact string replacements. Do not regenerate the entire file. Returns a success message plus edit details, including a unified diff and first changed line.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "type": "string",
+          "description": "Path for the main HTML file."
+        },
+        "old_text": {
+          "type": "string",
+          "description": "Exact text to replace. Must match the file contents."
+        },
+        "new_text": {
+          "type": "string",
+          "description": "Replacement text."
+        },
+        "count": {
+          "type": "integer",
+          "description": "How many occurrences to replace. Use -1 for all."
+        },
+        "edits": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "old_text": {
+                "type": "string"
+              },
+              "new_text": {
+                "type": "string"
+              },
+              "count": {
+                "type": "integer"
+              }
+            },
+            "required": [
+              "old_text",
+              "new_text"
+            ]
+          }
+        }
+      }
+    },
+    "openai_parameters": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Path for the main HTML file."
+        },
+        "old_text": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Exact text to replace. Must match the file contents."
+        },
+        "new_text": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Replacement text."
+        },
+        "count": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "How many occurrences to replace. Use -1 for all."
+        },
+        "edits": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "object",
+            "properties": {
+              "old_text": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "new_text": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "count": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "old_text",
+              "new_text",
+              "count"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "old_text",
+        "new_text",
+        "count",
+        "edits"
+      ]
+    }
+  },
+  {
+    "name": "generate_images",
+    "description": "Generate image URLs from prompts using an image generation model. Prompt in detail, and when prompting for people, include details about their appearance such as their ethnicity, hair color, features, etc.You can pass multiple prompts at once.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "prompts": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "description": "Prompt describing a single image to generate."
+          }
+        }
+      },
+      "required": [
+        "prompts"
+      ]
+    },
+    "openai_parameters": {
+      "type": "object",
+      "properties": {
+        "prompts": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "string",
+            "description": "Prompt describing a single image to generate."
+          }
+        }
+      },
+      "required": [
+        "prompts"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "remove_backgrounds",
+    "description": "Remove the backgrounds from one or more images in one batch. Returns URLs to the processed images with transparent backgrounds in input order.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "image_urls": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "description": "URL of an image to remove the background from."
+          }
+        }
+      },
+      "required": [
+        "image_urls"
+      ]
+    },
+    "openai_parameters": {
+      "type": "object",
+      "properties": {
+        "image_urls": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "string",
+            "description": "URL of an image to remove the background from."
+          }
+        }
+      },
+      "required": [
+        "image_urls"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "edit_images",
+    "description": "Edit or upscale one or more images by running independent edits in one batch. Each edit has its own prompt, ordered main/reference image URLs, and optional aspect ratio. Results are returned in edit order.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "edits": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "properties": {
+              "prompt": {
+                "type": "string",
+                "description": "Clear instruction for this independent edit. Refer to inputs as image 1, image 2, and so on when multiple images are provided."
+              },
+              "image_urls": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "description": "URL of a source or reference image."
+                },
+                "description": "Ordered image URLs for this edit: put the main image first, followed by any reference images."
+              },
+              "aspect_ratio": {
+                "type": "string",
+                "enum": [
+                  "match_input_image",
+                  "1:1",
+                  "16:9",
+                  "9:16",
+                  "4:3",
+                  "3:4",
+                  "3:2",
+                  "2:3"
+                ],
+                "default": "match_input_image",
+                "description": "Optional aspect ratio for this edited image. Use match_input_image to match its main image."
+              }
+            },
+            "required": [
+              "prompt",
+              "image_urls"
+            ]
+          },
+          "description": "Independent image edits to run in parallel. Results are returned in this same order."
+        }
+      },
+      "required": [
+        "edits"
+      ]
+    },
+    "openai_parameters": {
+      "type": "object",
+      "properties": {
+        "edits": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "properties": {
+              "prompt": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "Clear instruction for this independent edit. Refer to inputs as image 1, image 2, and so on when multiple images are provided."
+              },
+              "image_urls": {
+                "type": [
+                  "array",
+                  "null"
+                ],
+                "items": {
+                  "type": "string",
+                  "description": "URL of a source or reference image."
+                },
+                "description": "Ordered image URLs for this edit: put the main image first, followed by any reference images."
+              },
+              "aspect_ratio": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "enum": [
+                  "match_input_image",
+                  "1:1",
+                  "16:9",
+                  "9:16",
+                  "4:3",
+                  "3:4",
+                  "3:2",
+                  "2:3"
+                ],
+                "default": "match_input_image",
+                "description": "Optional aspect ratio for this edited image. Use match_input_image to match its main image."
+              }
+            },
+            "required": [
+              "prompt",
+              "image_urls",
+              "aspect_ratio"
+            ],
+            "additionalProperties": false
+          },
+          "description": "Independent image edits to run in parallel. Results are returned in this same order."
+        }
+      },
+      "required": [
+        "edits"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "extract_assets",
+    "description": "Extract one or more tightly cropped visual assets from the input screenshots or reference images using Gemini. Describe exactly one occurrence per list item with distinctive appearance, precise location, nearby context, and the 1-based screenshot number; distinguish repeated lookalikes instead of naming a generic asset. Returns each asset in request order with a permanent, embeddable public_url and an attached crop preview; genuinely absent or unisolatable items are unresolved. These assets are already saved — do NOT call save_assets on them (save_assets is only for user-uploaded images).",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "asset_descriptions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "description": "Identify exactly one visual-asset occurrence. Include its distinctive appearance (colors, shape, content, or visible wordmark), precise location, nearby UI/context, and the 1-based screenshot number when multiple screenshots are available. For repeated lookalikes, use a separate item for each wanted instance and distinguish it (for example, leftmost vs. rightmost); do not give only a generic category."
+          }
+        }
+      },
+      "required": [
+        "asset_descriptions"
+      ]
+    },
+    "openai_parameters": {
+      "type": "object",
+      "properties": {
+        "asset_descriptions": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "string",
+            "description": "Identify exactly one visual-asset occurrence. Include its distinctive appearance (colors, shape, content, or visible wordmark), precise location, nearby UI/context, and the 1-based screenshot number when multiple screenshots are available. For repeated lookalikes, use a separate item for each wanted instance and distinguish it (for example, leftmost vs. rightmost); do not give only a generic category."
+          }
+        }
+      },
+      "required": [
+        "asset_descriptions"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "screenshot_preview",
+    "description": "Render the current HTML file in a headless browser and return full-page desktop and mobile screenshots so you can visually verify your work. Use after creating or substantially editing the file to check layout, spacing, and fidelity to the requested design. Screenshots are returned as attached images.",
+    "parameters": {
+      "type": "object",
+      "properties": {}
+    },
+    "openai_parameters": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false,
+      "required": []
+    }
+  },
+  {
+    "name": "save_assets",
+    "description": "Promote one or more uploaded temporary image asset IDs to permanent URLs. Use this before embedding any uploaded images in code. Returns permanent public_url values to use in the generated code.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "asset_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "description": "Opaque temporary asset ID for an uploaded image that should be promoted to a permanent asset URL."
+          }
+        }
+      },
+      "required": [
+        "asset_ids"
+      ]
+    },
+    "openai_parameters": {
+      "type": "object",
+      "properties": {
+        "asset_ids": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "string",
+            "description": "Opaque temporary asset ID for an uploaded image that should be promoted to a permanent asset URL."
+          }
+        }
+      },
+      "required": [
+        "asset_ids"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "retrieve_option",
+    "description": "Retrieve the full HTML for a specific option (variant) so you can reference it.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "option_number": {
+          "type": "integer",
+          "description": "1-based option number to retrieve (Option 1, Option 2, etc.)."
+        }
+      },
+      "required": [
+        "option_number"
+      ]
+    },
+    "openai_parameters": {
+      "type": "object",
+      "properties": {
+        "option_number": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "1-based option number to retrieve (Option 1, Option 2, etc.)."
+        }
+      },
+      "required": [
+        "option_number"
+      ],
+      "additionalProperties": false
+    }
+  }
+]

@@ -1,0 +1,800 @@
+[
+  {
+    "input": {
+      "stack": "html_css",
+      "input_mode": "image",
+      "generation_type": "create",
+      "prompt": {
+        "text": "Build the sample.",
+        "images": [
+          "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAICAIAAAB/FOjAAAAAKUlEQVR4nGPUD+xnIAUwkaSagYGBBc46lTcRU9psUj6lNtBeAyPNQwkASTQFLyiWkD4AAAAASUVORK5CYII="
+        ],
+        "videos": []
+      },
+      "history": [],
+      "file_state": null,
+      "image_generation_enabled": false,
+      "design_system": "Dark background"
+    },
+    "message_sha256": [
+      "480bc317fbccca00ae9ec2cfaf48f4c304e1a01b45c58f8f929277686e5fad82",
+      "7a7b925b195b19f7090bdf90885fbbcc1b9761886469c944e229f09845a3b58b"
+    ]
+  },
+  {
+    "input": {
+      "stack": "html_css",
+      "input_mode": "text",
+      "generation_type": "create",
+      "prompt": {
+        "text": "Build the sample.",
+        "images": [],
+        "videos": []
+      },
+      "history": [],
+      "file_state": null,
+      "image_generation_enabled": false,
+      "design_system": "Dark background"
+    },
+    "message_sha256": [
+      "480bc317fbccca00ae9ec2cfaf48f4c304e1a01b45c58f8f929277686e5fad82",
+      "38414373ff1d229672fb3e9e41009b4ce02c1e6911882488adfd51356ad878ae"
+    ]
+  },
+  {
+    "input": {
+      "stack": "html_css",
+      "input_mode": "video",
+      "generation_type": "create",
+      "prompt": {
+        "text": "Build the sample.",
+        "images": [],
+        "videos": [
+          "data:video/mp4;base64,YWJj"
+        ]
+      },
+      "history": [],
+      "file_state": null,
+      "image_generation_enabled": false,
+      "design_system": "Dark background"
+    },
+    "message_sha256": [
+      "480bc317fbccca00ae9ec2cfaf48f4c304e1a01b45c58f8f929277686e5fad82",
+      "c76ec148789aac6487dc5d23ff84ee364f6ecf466373efd9fa78e97d0afbf495"
+    ]
+  },
+  {
+    "input": {
+      "stack": "html_css",
+      "input_mode": "image",
+      "generation_type": "update",
+      "prompt": {
+        "text": "Build the sample.",
+        "images": [
+          "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAICAIAAAB/FOjAAAAAKUlEQVR4nGPUD+xnIAUwkaSagYGBBc46lTcRU9psUj6lNtBeAyPNQwkASTQFLyiWkD4AAAAASUVORK5CYII="
+        ],
+        "videos": []
+      },
+      "history": [],
+      "file_state": {
+        "path": "index.html",
+        "content": "<html>snapshot</html>"
+      },
+      "image_generation_enabled": false,
+      "design_system": "Dark background"
+    },
+    "message_sha256": [
+      "480bc317fbccca00ae9ec2cfaf48f4c304e1a01b45c58f8f929277686e5fad82",
+      "2fa5b444d59923e5840c592d06343f736384de35c199856463c7a04029508320"
+    ]
+  },
+  {
+    "input": {
+      "stack": "html_css",
+      "input_mode": "text",
+      "generation_type": "update",
+      "prompt": {
+        "text": "Build the sample.",
+        "images": [],
+        "videos": []
+      },
+      "history": [
+        {
+          "role": "user",
+          "text": "Original",
+          "images": [],
+          "videos": []
+        },
+        {
+          "role": "assistant",
+          "text": "<html>before</html>",
+          "images": [],
+          "videos": []
+        },
+        {
+          "role": "user",
+          "text": "Adjust",
+          "images": [],
+          "videos": []
+        }
+      ],
+      "file_state": {
+        "path": "index.html",
+        "content": "<html>snapshot</html>"
+      },
+      "image_generation_enabled": false,
+      "design_system": "Dark background"
+    },
+    "message_sha256": [
+      "480bc317fbccca00ae9ec2cfaf48f4c304e1a01b45c58f8f929277686e5fad82",
+      "4e97bec7cb0f8550e19809dff7259ac2712e9a5c235e7a75138c822ef76a3a04",
+      "bbc790be3553de2c69e6d5b192b1017a02286f44f2422a0c31beeae448658c9e",
+      "48ac37e6007d1ccfd722826ccc8f3aab7a7c6171eb2e7f0e14347600232c5ac5"
+    ]
+  },
+  {
+    "input": {
+      "stack": "html_tailwind",
+      "input_mode": "image",
+      "generation_type": "create",
+      "prompt": {
+        "text": "Build the sample.",
+        "images": [
+          "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAICAIAAAB/FOjAAAAAKUlEQVR4nGPUD+xnIAUwkaSagYGBBc46lTcRU9psUj6lNtBeAyPNQwkASTQFLyiWkD4AAAAASUVORK5CYII="
+        ],
+        "videos": []
+      },
+      "history": [],
+      "file_state": null,
+      "image_generation_enabled": true,
+      "design_system": null
+    },
+    "message_sha256": [
+      "480bc317fbccca00ae9ec2cfaf48f4c304e1a01b45c58f8f929277686e5fad82",
+      "76c244201f5c57fec6a764a6a4b4315a63f82696508073dd1d860686923ae844"
+    ]
+  },
+  {
+    "input": {
+      "stack": "html_tailwind",
+      "input_mode": "text",
+      "generation_type": "create",
+      "prompt": {
+        "text": "Build the sample.",
+        "images": [],
+        "videos": []
+      },
+      "history": [],
+      "file_state": null,
+      "image_generation_enabled": true,
+      "design_system": null
+    },
+    "message_sha256": [
+      "480bc317fbccca00ae9ec2cfaf48f4c304e1a01b45c58f8f929277686e5fad82",
+      "a2a7265e7d27d097db1c96a0648c059db98afad24f4c01f63aa76c6f8c672725"
+    ]
+  },
+  {
+    "input": {
+      "stack": "html_tailwind",
+      "input_mode": "video",
+      "generation_type": "create",
+      "prompt": {
+        "text": "Build the sample.",
+        "images": [],
+        "videos": [
+          "data:video/mp4;base64,YWJj"
+        ]
+      },
+      "history": [],
+      "file_state": null,
+      "image_generation_enabled": true,
+      "design_system": null
+    },
+    "message_sha256": [
+      "480bc317fbccca00ae9ec2cfaf48f4c304e1a01b45c58f8f929277686e5fad82",
+      "2a9ed14fd09b946a2df5b42be33fbd58ba6bd34e77ac0aaacceb8857f543163a"
+    ]
+  },
+  {
+    "input": {
+      "stack": "html_tailwind",
+      "input_mode": "image",
+      "generation_type": "update",
+      "prompt": {
+        "text": "Build the sample.",
+        "images": [
+          "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAICAIAAAB/FOjAAAAAKUlEQVR4nGPUD+xnIAUwkaSagYGBBc46lTcRU9psUj6lNtBeAyPNQwkASTQFLyiWkD4AAAAASUVORK5CYII="
+        ],
+        "videos": []
+      },
+      "history": [],
+      "file_state": {
+        "path": "index.html",
+        "content": "<html>snapshot</html>"
+      },
+      "image_generation_enabled": true,
+      "design_system": null
+    },
+    "message_sha256": [
+      "480bc317fbccca00ae9ec2cfaf48f4c304e1a01b45c58f8f929277686e5fad82",
+      "c8b066a4e05c9d1583d9ee554d2311e86cacecec0192968b78f911f1deff1d62"
+    ]
+  },
+  {
+    "input": {
+      "stack": "html_tailwind",
+      "input_mode": "text",
+      "generation_type": "update",
+      "prompt": {
+        "text": "Build the sample.",
+        "images": [],
+        "videos": []
+      },
+      "history": [
+        {
+          "role": "user",
+          "text": "Original",
+          "images": [],
+          "videos": []
+        },
+        {
+          "role": "assistant",
+          "text": "<html>before</html>",
+          "images": [],
+          "videos": []
+        },
+        {
+          "role": "user",
+          "text": "Adjust",
+          "images": [],
+          "videos": []
+        }
+      ],
+      "file_state": {
+        "path": "index.html",
+        "content": "<html>snapshot</html>"
+      },
+      "image_generation_enabled": true,
+      "design_system": null
+    },
+    "message_sha256": [
+      "480bc317fbccca00ae9ec2cfaf48f4c304e1a01b45c58f8f929277686e5fad82",
+      "49231b2382457486071f379c23b997ac0cf0771205c62309ac5fa3ba1901252c",
+      "bbc790be3553de2c69e6d5b192b1017a02286f44f2422a0c31beeae448658c9e",
+      "48ac37e6007d1ccfd722826ccc8f3aab7a7c6171eb2e7f0e14347600232c5ac5"
+    ]
+  },
+  {
+    "input": {
+      "stack": "react_tailwind",
+      "input_mode": "image",
+      "generation_type": "create",
+      "prompt": {
+        "text": "Build the sample.",
+        "images": [
+          "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAICAIAAAB/FOjAAAAAKUlEQVR4nGPUD+xnIAUwkaSagYGBBc46lTcRU9psUj6lNtBeAyPNQwkASTQFLyiWkD4AAAAASUVORK5CYII="
+        ],
+        "videos": []
+      },
+      "history": [],
+      "file_state": null,
+      "image_generation_enabled": false,
+      "design_system": null
+    },
+    "message_sha256": [
+      "480bc317fbccca00ae9ec2cfaf48f4c304e1a01b45c58f8f929277686e5fad82",
+      "c33f589baf16f8de1487a4a80aa326edfba0ca587f0934d7055d1f004b883666"
+    ]
+  },
+  {
+    "input": {
+      "stack": "react_tailwind",
+      "input_mode": "text",
+      "generation_type": "create",
+      "prompt": {
+        "text": "Build the sample.",
+        "images": [],
+        "videos": []
+      },
+      "history": [],
+      "file_state": null,
+      "image_generation_enabled": false,
+      "design_system": null
+    },
+    "message_sha256": [
+      "480bc317fbccca00ae9ec2cfaf48f4c304e1a01b45c58f8f929277686e5fad82",
+      "01a5145cfe03660af95f6b38a612cf34c209426f02f29ae3602ddd173efc0e3d"
+    ]
+  },
+  {
+    "input": {
+      "stack": "react_tailwind",
+      "input_mode": "video",
+      "generation_type": "create",
+      "prompt": {
+        "text": "Build the sample.",
+        "images": [],
+        "videos": [
+          "data:video/mp4;base64,YWJj"
+        ]
+      },
+      "history": [],
+      "file_state": null,
+      "image_generation_enabled": false,
+      "design_system": null
+    },
+    "message_sha256": [
+      "480bc317fbccca00ae9ec2cfaf48f4c304e1a01b45c58f8f929277686e5fad82",
+      "060a4c18d775ad36e6ad9692805602a283984247cbd7f47a96b161df075f584f"
+    ]
+  },
+  {
+    "input": {
+      "stack": "react_tailwind",
+      "input_mode": "image",
+      "generation_type": "update",
+      "prompt": {
+        "text": "Build the sample.",
+        "images": [
+          "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAICAIAAAB/FOjAAAAAKUlEQVR4nGPUD+xnIAUwkaSagYGBBc46lTcRU9psUj6lNtBeAyPNQwkASTQFLyiWkD4AAAAASUVORK5CYII="
+        ],
+        "videos": []
+      },
+      "history": [],
+      "file_state": {
+        "path": "index.html",
+        "content": "<html>snapshot</html>"
+      },
+      "image_generation_enabled": false,
+      "design_system": null
+    },
+    "message_sha256": [
+      "480bc317fbccca00ae9ec2cfaf48f4c304e1a01b45c58f8f929277686e5fad82",
+      "695dbba126f27ef069c558ae1875830cf9071ef46780f56f9f9517b2f119e50b"
+    ]
+  },
+  {
+    "input": {
+      "stack": "react_tailwind",
+      "input_mode": "text",
+      "generation_type": "update",
+      "prompt": {
+        "text": "Build the sample.",
+        "images": [],
+        "videos": []
+      },
+      "history": [
+        {
+          "role": "user",
+          "text": "Original",
+          "images": [],
+          "videos": []
+        },
+        {
+          "role": "assistant",
+          "text": "<html>before</html>",
+          "images": [],
+          "videos": []
+        },
+        {
+          "role": "user",
+          "text": "Adjust",
+          "images": [],
+          "videos": []
+        }
+      ],
+      "file_state": {
+        "path": "index.html",
+        "content": "<html>snapshot</html>"
+      },
+      "image_generation_enabled": false,
+      "design_system": null
+    },
+    "message_sha256": [
+      "480bc317fbccca00ae9ec2cfaf48f4c304e1a01b45c58f8f929277686e5fad82",
+      "6b3d7a43ea309f59855e75880e473111e9ac9673369e3b3279eccfd1aa753bed",
+      "bbc790be3553de2c69e6d5b192b1017a02286f44f2422a0c31beeae448658c9e",
+      "48ac37e6007d1ccfd722826ccc8f3aab7a7c6171eb2e7f0e14347600232c5ac5"
+    ]
+  },
+  {
+    "input": {
+      "stack": "bootstrap",
+      "input_mode": "image",
+      "generation_type": "create",
+      "prompt": {
+        "text": "Build the sample.",
+        "images": [
+          "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAICAIAAAB/FOjAAAAAKUlEQVR4nGPUD+xnIAUwkaSagYGBBc46lTcRU9psUj6lNtBeAyPNQwkASTQFLyiWkD4AAAAASUVORK5CYII="
+        ],
+        "videos": []
+      },
+      "history": [],
+      "file_state": null,
+      "image_generation_enabled": true,
+      "design_system": "Dark background"
+    },
+    "message_sha256": [
+      "480bc317fbccca00ae9ec2cfaf48f4c304e1a01b45c58f8f929277686e5fad82",
+      "c5fb7537eccef51239923fe98e71b18ec27f0c4bfc038eed5fafd18dd8ef1792"
+    ]
+  },
+  {
+    "input": {
+      "stack": "bootstrap",
+      "input_mode": "text",
+      "generation_type": "create",
+      "prompt": {
+        "text": "Build the sample.",
+        "images": [],
+        "videos": []
+      },
+      "history": [],
+      "file_state": null,
+      "image_generation_enabled": true,
+      "design_system": "Dark background"
+    },
+    "message_sha256": [
+      "480bc317fbccca00ae9ec2cfaf48f4c304e1a01b45c58f8f929277686e5fad82",
+      "7fd9102f83a028807ef1929336bab6a5eeaa52ba1016b9a203343775c0d418d3"
+    ]
+  },
+  {
+    "input": {
+      "stack": "bootstrap",
+      "input_mode": "video",
+      "generation_type": "create",
+      "prompt": {
+        "text": "Build the sample.",
+        "images": [],
+        "videos": [
+          "data:video/mp4;base64,YWJj"
+        ]
+      },
+      "history": [],
+      "file_state": null,
+      "image_generation_enabled": true,
+      "design_system": "Dark background"
+    },
+    "message_sha256": [
+      "480bc317fbccca00ae9ec2cfaf48f4c304e1a01b45c58f8f929277686e5fad82",
+      "11ed14406dbfb9820794fea24ce139f313bdeb48a7705d5e668b03ca4cd1b5a7"
+    ]
+  },
+  {
+    "input": {
+      "stack": "bootstrap",
+      "input_mode": "image",
+      "generation_type": "update",
+      "prompt": {
+        "text": "Build the sample.",
+        "images": [
+          "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAICAIAAAB/FOjAAAAAKUlEQVR4nGPUD+xnIAUwkaSagYGBBc46lTcRU9psUj6lNtBeAyPNQwkASTQFLyiWkD4AAAAASUVORK5CYII="
+        ],
+        "videos": []
+      },
+      "history": [],
+      "file_state": {
+        "path": "index.html",
+        "content": "<html>snapshot</html>"
+      },
+      "image_generation_enabled": true,
+      "design_system": "Dark background"
+    },
+    "message_sha256": [
+      "480bc317fbccca00ae9ec2cfaf48f4c304e1a01b45c58f8f929277686e5fad82",
+      "96f798d90069951f1ef1e0654852ea4a3f39047256fb68b5bf0b7379e00f6544"
+    ]
+  },
+  {
+    "input": {
+      "stack": "bootstrap",
+      "input_mode": "text",
+      "generation_type": "update",
+      "prompt": {
+        "text": "Build the sample.",
+        "images": [],
+        "videos": []
+      },
+      "history": [
+        {
+          "role": "user",
+          "text": "Original",
+          "images": [],
+          "videos": []
+        },
+        {
+          "role": "assistant",
+          "text": "<html>before</html>",
+          "images": [],
+          "videos": []
+        },
+        {
+          "role": "user",
+          "text": "Adjust",
+          "images": [],
+          "videos": []
+        }
+      ],
+      "file_state": {
+        "path": "index.html",
+        "content": "<html>snapshot</html>"
+      },
+      "image_generation_enabled": true,
+      "design_system": "Dark background"
+    },
+    "message_sha256": [
+      "480bc317fbccca00ae9ec2cfaf48f4c304e1a01b45c58f8f929277686e5fad82",
+      "b0814ab98a9e5d312cda323c1fdfa2f81c8d1f7f57ac35d1534a320fc6d8a3fd",
+      "bbc790be3553de2c69e6d5b192b1017a02286f44f2422a0c31beeae448658c9e",
+      "48ac37e6007d1ccfd722826ccc8f3aab7a7c6171eb2e7f0e14347600232c5ac5"
+    ]
+  },
+  {
+    "input": {
+      "stack": "ionic_tailwind",
+      "input_mode": "image",
+      "generation_type": "create",
+      "prompt": {
+        "text": "Build the sample.",
+        "images": [
+          "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAICAIAAAB/FOjAAAAAKUlEQVR4nGPUD+xnIAUwkaSagYGBBc46lTcRU9psUj6lNtBeAyPNQwkASTQFLyiWkD4AAAAASUVORK5CYII="
+        ],
+        "videos": []
+      },
+      "history": [],
+      "file_state": null,
+      "image_generation_enabled": false,
+      "design_system": null
+    },
+    "message_sha256": [
+      "480bc317fbccca00ae9ec2cfaf48f4c304e1a01b45c58f8f929277686e5fad82",
+      "6d7558ea72e3ee17b8656c0f79f314098b6b0109c3ac96d997ccaaebb15ecbb8"
+    ]
+  },
+  {
+    "input": {
+      "stack": "ionic_tailwind",
+      "input_mode": "text",
+      "generation_type": "create",
+      "prompt": {
+        "text": "Build the sample.",
+        "images": [],
+        "videos": []
+      },
+      "history": [],
+      "file_state": null,
+      "image_generation_enabled": false,
+      "design_system": null
+    },
+    "message_sha256": [
+      "480bc317fbccca00ae9ec2cfaf48f4c304e1a01b45c58f8f929277686e5fad82",
+      "d30a073ece651c895f1d5f263e3b3c88b4d3325997f00473af610cf84dafef10"
+    ]
+  },
+  {
+    "input": {
+      "stack": "ionic_tailwind",
+      "input_mode": "video",
+      "generation_type": "create",
+      "prompt": {
+        "text": "Build the sample.",
+        "images": [],
+        "videos": [
+          "data:video/mp4;base64,YWJj"
+        ]
+      },
+      "history": [],
+      "file_state": null,
+      "image_generation_enabled": false,
+      "design_system": null
+    },
+    "message_sha256": [
+      "480bc317fbccca00ae9ec2cfaf48f4c304e1a01b45c58f8f929277686e5fad82",
+      "568617619c2e92038615bfd8b6ba8a4e2a6ba22a6a7b80b61f16804bdf314ea7"
+    ]
+  },
+  {
+    "input": {
+      "stack": "ionic_tailwind",
+      "input_mode": "image",
+      "generation_type": "update",
+      "prompt": {
+        "text": "Build the sample.",
+        "images": [
+          "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAICAIAAAB/FOjAAAAAKUlEQVR4nGPUD+xnIAUwkaSagYGBBc46lTcRU9psUj6lNtBeAyPNQwkASTQFLyiWkD4AAAAASUVORK5CYII="
+        ],
+        "videos": []
+      },
+      "history": [],
+      "file_state": {
+        "path": "index.html",
+        "content": "<html>snapshot</html>"
+      },
+      "image_generation_enabled": false,
+      "design_system": null
+    },
+    "message_sha256": [
+      "480bc317fbccca00ae9ec2cfaf48f4c304e1a01b45c58f8f929277686e5fad82",
+      "d1ac8c213b0c4f92011ae0b7a87f4db105deda3220ab30f4f1daf26001f984f2"
+    ]
+  },
+  {
+    "input": {
+      "stack": "ionic_tailwind",
+      "input_mode": "text",
+      "generation_type": "update",
+      "prompt": {
+        "text": "Build the sample.",
+        "images": [],
+        "videos": []
+      },
+      "history": [
+        {
+          "role": "user",
+          "text": "Original",
+          "images": [],
+          "videos": []
+        },
+        {
+          "role": "assistant",
+          "text": "<html>before</html>",
+          "images": [],
+          "videos": []
+        },
+        {
+          "role": "user",
+          "text": "Adjust",
+          "images": [],
+          "videos": []
+        }
+      ],
+      "file_state": {
+        "path": "index.html",
+        "content": "<html>snapshot</html>"
+      },
+      "image_generation_enabled": false,
+      "design_system": null
+    },
+    "message_sha256": [
+      "480bc317fbccca00ae9ec2cfaf48f4c304e1a01b45c58f8f929277686e5fad82",
+      "41c46bde36053606410e5d03d3554bf9514d878057683a4787e5e2bbf1d65814",
+      "bbc790be3553de2c69e6d5b192b1017a02286f44f2422a0c31beeae448658c9e",
+      "48ac37e6007d1ccfd722826ccc8f3aab7a7c6171eb2e7f0e14347600232c5ac5"
+    ]
+  },
+  {
+    "input": {
+      "stack": "vue_tailwind",
+      "input_mode": "image",
+      "generation_type": "create",
+      "prompt": {
+        "text": "Build the sample.",
+        "images": [
+          "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAICAIAAAB/FOjAAAAAKUlEQVR4nGPUD+xnIAUwkaSagYGBBc46lTcRU9psUj6lNtBeAyPNQwkASTQFLyiWkD4AAAAASUVORK5CYII="
+        ],
+        "videos": []
+      },
+      "history": [],
+      "file_state": null,
+      "image_generation_enabled": true,
+      "design_system": null
+    },
+    "message_sha256": [
+      "480bc317fbccca00ae9ec2cfaf48f4c304e1a01b45c58f8f929277686e5fad82",
+      "873ec30d68a1efd769fa01bfc1ee625c5738ed7ccde3bac0a1355088843a5762"
+    ]
+  },
+  {
+    "input": {
+      "stack": "vue_tailwind",
+      "input_mode": "text",
+      "generation_type": "create",
+      "prompt": {
+        "text": "Build the sample.",
+        "images": [],
+        "videos": []
+      },
+      "history": [],
+      "file_state": null,
+      "image_generation_enabled": true,
+      "design_system": null
+    },
+    "message_sha256": [
+      "480bc317fbccca00ae9ec2cfaf48f4c304e1a01b45c58f8f929277686e5fad82",
+      "aa45d5a3045b9bd5ec54eeb61803b4ae48bdb611f23b52a3d06f9683409e7710"
+    ]
+  },
+  {
+    "input": {
+      "stack": "vue_tailwind",
+      "input_mode": "video",
+      "generation_type": "create",
+      "prompt": {
+        "text": "Build the sample.",
+        "images": [],
+        "videos": [
+          "data:video/mp4;base64,YWJj"
+        ]
+      },
+      "history": [],
+      "file_state": null,
+      "image_generation_enabled": true,
+      "design_system": null
+    },
+    "message_sha256": [
+      "480bc317fbccca00ae9ec2cfaf48f4c304e1a01b45c58f8f929277686e5fad82",
+      "358383fa9b73fc6730b8d52d30474b9855add126f933910fb22d7a70664825b3"
+    ]
+  },
+  {
+    "input": {
+      "stack": "vue_tailwind",
+      "input_mode": "image",
+      "generation_type": "update",
+      "prompt": {
+        "text": "Build the sample.",
+        "images": [
+          "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAICAIAAAB/FOjAAAAAKUlEQVR4nGPUD+xnIAUwkaSagYGBBc46lTcRU9psUj6lNtBeAyPNQwkASTQFLyiWkD4AAAAASUVORK5CYII="
+        ],
+        "videos": []
+      },
+      "history": [],
+      "file_state": {
+        "path": "index.html",
+        "content": "<html>snapshot</html>"
+      },
+      "image_generation_enabled": true,
+      "design_system": null
+    },
+    "message_sha256": [
+      "480bc317fbccca00ae9ec2cfaf48f4c304e1a01b45c58f8f929277686e5fad82",
+      "bec3c9c934f9b7d6105eb4c70c13a1b4bf7cd237e09992e3cf605f51c69ac0e7"
+    ]
+  },
+  {
+    "input": {
+      "stack": "vue_tailwind",
+      "input_mode": "text",
+      "generation_type": "update",
+      "prompt": {
+        "text": "Build the sample.",
+        "images": [],
+        "videos": []
+      },
+      "history": [
+        {
+          "role": "user",
+          "text": "Original",
+          "images": [],
+          "videos": []
+        },
+        {
+          "role": "assistant",
+          "text": "<html>before</html>",
+          "images": [],
+          "videos": []
+        },
+        {
+          "role": "user",
+          "text": "Adjust",
+          "images": [],
+          "videos": []
+        }
+      ],
+      "file_state": {
+        "path": "index.html",
+        "content": "<html>snapshot</html>"
+      },
+      "image_generation_enabled": true,
+      "design_system": null
+    },
+    "message_sha256": [
+      "480bc317fbccca00ae9ec2cfaf48f4c304e1a01b45c58f8f929277686e5fad82",
+      "7ba95139069857ab8c8eafde4a03ad26c429328bc46c39d42cb4030047e6c14c",
+      "bbc790be3553de2c69e6d5b192b1017a02286f44f2422a0c31beeae448658c9e",
+      "48ac37e6007d1ccfd722826ccc8f3aab7a7c6171eb2e7f0e14347600232c5ac5"
+    ]
+  }
+]

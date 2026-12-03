@@ -1,0 +1,146 @@
+[
+  {
+    "method": "MOUNT",
+    "path": "/local-assets"
+  },
+  {
+    "method": "WEBSOCKET",
+    "path": "/generate-code"
+  },
+  {
+    "method": "POST",
+    "path": "/api/screenshot"
+  },
+  {
+    "method": "GET",
+    "path": "/"
+  },
+  {
+    "method": "GET",
+    "path": "/api/capabilities"
+  },
+  {
+    "method": "GET",
+    "path": "/eval_input_files"
+  },
+  {
+    "method": "GET",
+    "path": "/evals"
+  },
+  {
+    "method": "POST",
+    "path": "/openai-input-compare"
+  },
+  {
+    "method": "POST",
+    "path": "/run_evals"
+  },
+  {
+    "method": "POST",
+    "path": "/run_evals_stream"
+  },
+  {
+    "method": "GET",
+    "path": "/models"
+  },
+  {
+    "method": "GET",
+    "path": "/best-of-n-evals"
+  },
+  {
+    "method": "GET",
+    "path": "/output_folders"
+  },
+  {
+    "method": "POST",
+    "path": "/api/export"
+  },
+  {
+    "method": "GET",
+    "path": "/api/design-systems"
+  },
+  {
+    "method": "POST",
+    "path": "/api/design-systems"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/design-systems/{design_system_id}"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/design-systems/{design_system_id}"
+  },
+  {
+    "method": "GET",
+    "path": "/prompt-reports"
+  },
+  {
+    "method": "GET",
+    "path": "/prompt-reports/content"
+  },
+  {
+    "method": "POST",
+    "path": "/prompt-reports/prune"
+  },
+  {
+    "method": "GET",
+    "path": "/agent-runs"
+  },
+  {
+    "method": "GET",
+    "path": "/agent-runs/{run_id}"
+  },
+  {
+    "method": "GET",
+    "path": "/agent-runs/{run_id}/output"
+  },
+  {
+    "method": "GET",
+    "path": "/agent-runs/{run_id}/assets/{filename}"
+  },
+  {
+    "method": "POST",
+    "path": "/agent-runs/prune"
+  },
+  {
+    "method": "GET",
+    "path": "/eval-sets"
+  },
+  {
+    "method": "GET",
+    "path": "/eval-sets/{set_name}"
+  },
+  {
+    "method": "GET",
+    "path": "/eval-sets/{set_name}/images/{filename}"
+  },
+  {
+    "method": "GET",
+    "path": "/eval-sessions"
+  },
+  {
+    "method": "GET",
+    "path": "/eval-sessions/active"
+  },
+  {
+    "method": "POST",
+    "path": "/eval-sessions"
+  },
+  {
+    "method": "POST",
+    "path": "/eval-sessions/{session_id}/activate"
+  },
+  {
+    "method": "GET",
+    "path": "/eval-sessions/{session_id}/matrix"
+  },
+  {
+    "method": "PUT",
+    "path": "/eval-sessions/{session_id}/model-order"
+  },
+  {
+    "method": "PUT",
+    "path": "/eval-sessions/{session_id}/model-notes"
+  }
+]

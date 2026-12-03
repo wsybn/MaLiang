@@ -1,0 +1,8 @@
+
+## Design system
+
+If the design system conflicts with other instructions, prioritize the design system.
+
+<design_system>
+{{design}}
+</design_system>

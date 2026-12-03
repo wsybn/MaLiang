@@ -1,0 +1,29 @@
+{
+  "events": [
+    {
+      "type": "response.reasoning_summary_text.delta",
+      "delta": "Reviewing"
+    },
+    {
+      "type": "response.output_text.delta",
+      "delta": "<html>sample</html>"
+    }
+  ],
+  "parsed": [
+    {
+      "type": "thinking_delta",
+      "text": "Reviewing",
+      "tool_call_id": null,
+      "tool_name": null,
+      "tool_arguments": null
+    },
+    {
+      "type": "assistant_delta",
+      "text": "<html>sample</html>",
+      "tool_call_id": null,
+      "tool_name": null,
+      "tool_arguments": null
+    }
+  ],
+  "text": "<html>sample</html>"
+}

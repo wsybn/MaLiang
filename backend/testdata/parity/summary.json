@@ -1,0 +1,5 @@
+{
+  "truncated": "  SYSTEM: A simple system message\n  ASSISTANT: <html> xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...\n  USER: change the heading + [1 images]",
+  "full": "  SYSTEM: A simple system message\n  ASSISTANT: <html> xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx </html>\n  USER: change the heading + [1 images]",
+  "preview": "1. SYSTEM\n   A simple system message\n2. ASSISTANT\n   <html> xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx ... [collapsed 280 chars] ...\n   xxxxxxxxxxxxxxxxxxxxxx </html>\n3. USER [1 media]\n   change the heading"
+}

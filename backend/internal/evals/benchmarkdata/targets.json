@@ -1,0 +1,81 @@
+[
+  {
+    "target_id": "logo",
+    "category": "logo",
+    "description": "Complete purple diamond mark plus LUMA wordmark at the far left of the white top navigation in screenshot 1; exclude the navbar.",
+    "image_index": 1,
+    "expected_box_2d": [
+      42.5,
+      40.0,
+      117.5,
+      125.83333333333333
+    ]
+  },
+  {
+    "target_id": "illustration",
+    "category": "photo_or_illustration",
+    "description": "Rectangular blue mountain-and-sun illustration in the large left card of screenshot 1; exclude its white card and text below.",
+    "image_index": 1,
+    "expected_box_2d": [
+      222.5,
+      63.333333333333336,
+      700.0,
+      603.3333333333334
+    ]
+  },
+  {
+    "target_id": "small_icon",
+    "category": "small_icon",
+    "description": "Small dark magnifying-glass glyph inside the pale circular control at the top-right of screenshot 1; extract the glyph only.",
+    "image_index": 1,
+    "expected_box_2d": [
+      57.5,
+      906.6666666666666,
+      115.0,
+      945.0
+    ]
+  },
+  {
+    "target_id": "duplicate_left",
+    "category": "duplicate_instance",
+    "description": "Left teal four-point sparkle icon in the card labeled Primary on the right side of screenshot 1; icon only, not its card or label.",
+    "image_index": 1,
+    "expected_box_2d": [
+      276.25,
+      700.8333333333333,
+      362.5,
+      758.3333333333333
+    ]
+  },
+  {
+    "target_id": "duplicate_right",
+    "category": "duplicate_instance",
+    "description": "Right teal four-point sparkle icon in the card labeled Backup on the right side of screenshot 1; icon only, not its card or label.",
+    "image_index": 1,
+    "expected_box_2d": [
+      276.25,
+      850.8333333333334,
+      362.5,
+      908.3333333333334
+    ]
+  },
+  {
+    "target_id": "second_source_photo",
+    "category": "multiple_source_images",
+    "description": "Wide sunrise mountain photo in the central white article card of screenshot 2; exclude the card, header, and caption below.",
+    "image_index": 2,
+    "expected_box_2d": [
+      220.0,
+      108.0,
+      742.8571428571429,
+      892.0
+    ]
+  },
+  {
+    "target_id": "absent",
+    "category": "absent_target",
+    "description": "Orange rocket icon next to a Launch button in screenshot 2; this exact asset may be absent, so do not substitute another icon.",
+    "image_index": null,
+    "expected_box_2d": null
+  }
+]

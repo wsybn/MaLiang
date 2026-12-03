@@ -1,0 +1,42 @@
+[
+  {
+    "input": "example.com",
+    "want": "https://example.com"
+  },
+  {
+    "input": "http://example.test:8080/path?q=x",
+    "want": "http://example.test:8080/path?q=x"
+  },
+  {
+    "input": " \tlocalhost:1234/a ",
+    "want": "https://localhost:1234/a"
+  },
+  {
+    "input": "https://example.test/#a",
+    "want": "https://example.test/#a"
+  },
+  {
+    "input": "ftp://example.test",
+    "error": "Unsupported protocol: ftp"
+  },
+  {
+    "input": "file:///home",
+    "error": "Unsupported protocol: file"
+  },
+  {
+    "input": "www.example.com",
+    "want": "https://www.example.com"
+  },
+  {
+    "input": "192.168.1.1:8080",
+    "want": "https://192.168.1.1:8080"
+  },
+  {
+    "input": "example.com?q=search&lang=en",
+    "want": "https://example.com?q=search&lang=en"
+  },
+  {
+    "input": "user:pass@example.test",
+    "want": "https://user:pass@example.test"
+  }
+]

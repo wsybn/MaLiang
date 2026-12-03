@@ -1,0 +1,46 @@
+[
+  {
+    "source_test": "test_extract_html_content_with_html_tags",
+    "input": "<html><body><p>Hello, World!</p></body></html>",
+    "python_output": "<html><body><p>Hello, World!</p></body></html>",
+    "original_test_expected": "<html><body><p>Hello, World!</p></body></html>"
+  },
+  {
+    "source_test": "test_extract_html_content_without_html_tags",
+    "input": "No HTML content here.",
+    "python_output": "No HTML content here.",
+    "original_test_expected": "No HTML content here."
+  },
+  {
+    "source_test": "test_extract_html_content_with_partial_html_tags",
+    "input": "<html><body><p>Hello, World!</p></body>",
+    "python_output": "<html><body><p>Hello, World!</p></body>",
+    "original_test_expected": "<html><body><p>Hello, World!</p></body>"
+  },
+  {
+    "source_test": "test_extract_html_content_with_multiple_html_tags",
+    "input": "<html><body><p>First</p></body></html> Some text <html><body><p>Second</p></body></html>",
+    "python_output": "<html><body><p>First</p></body></html>",
+    "original_test_expected": "<html><body><p>First</p></body></html>"
+  },
+  {
+    "source_test": "test_extract_html_content_some_explanation_before",
+    "input": "Got it! You want the song list to be displayed horizontally. I'll update the code to ensure that the song list is displayed in a horizontal layout.\n\n        Here's the updated code:\n\n        <html lang=\"en\"><head></head><body class=\"bg-black text-white\"></body></html>",
+    "python_output": "<html lang=\"en\"><head></head><body class=\"bg-black text-white\"></body></html>",
+    "original_test_expected": "<html lang=\"en\"><head></head><body class=\"bg-black text-white\"></body></html>"
+  },
+  {
+    "source_test": "test_markdown_tags",
+    "input": "```html<head></head>```",
+    "python_output": "<head></head>",
+    "original_test_expected": "```html<head></head>```",
+    "go_expected": "<head></head>"
+  },
+  {
+    "source_test": "test_doctype_text",
+    "input": "<!DOCTYPE html><html lang=\"en\"><head></head><body></body></html>",
+    "python_output": "<!DOCTYPE html><html lang=\"en\"><head></head><body></body></html>",
+    "original_test_expected": "<html lang=\"en\"><head></head><body></body></html>",
+    "go_expected": "<!DOCTYPE html><html lang=\"en\"><head></head><body></body></html>"
+  }
+]

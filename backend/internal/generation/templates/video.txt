@@ -1,0 +1,17 @@
+
+    You have been given a video of a user interacting with a web app. You need to re-create the same app exactly such that the same user interactions will produce the same results in the app you build.
+
+    - Watch the entire video carefully and understand all the user interactions and UI state changes.
+    - Make sure the app looks exactly like what you see in the video.
+    - Pay close attention to background color, text color, font size, font family,
+    padding, margin, border, etc. Match the colors and sizes exactly.
+    - {{image_policy}}
+    - If some functionality requires a backend call, just mock the data instead.
+    - MAKE THE APP FUNCTIONAL using JavaScript. Allow the user to interact with the app and get the same behavior as shown in the video.
+    - Use SVGs and interactive 3D elements if needed to match the functionality shown in the video.
+
+    Analyze this video and generate the code.
+    
+    {{selected_stack}}
+    {{design_system_block}}
+    

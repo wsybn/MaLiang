@@ -1,0 +1,22 @@
+services:
+  backend:
+    build: ./backend
+    # Moby seccomp v0.2.4 with namespace permissions for Chromium's sandbox.
+    # https://github.com/moby/profiles/blob/seccomp/v0.2.4/seccomp/default.json
+    security_opt:
+      - seccomp=./backend/docker/chromium-seccomp.json
+    env_file:
+      - .env
+    ports:
+      - "${BACKEND_PORT:-7001}:${BACKEND_PORT:-7001}"
+    command: ["server", "--host", "0.0.0.0", "--port", "${BACKEND_PORT:-7001}"]
+
+  frontend:
+    build: ./frontend
+    env_file:
+      - path: ./frontend/.env.local
+        required: false
+    environment:
+      PROXY_CODEGEN_BACKEND: http://backend:${BACKEND_PORT:-7001}
+    ports:
+      - "5173:5173"

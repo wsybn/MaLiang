@@ -1,0 +1,20 @@
+
+
+## Uploaded image asset IDs
+
+The uploaded images in this turn are available to the save_assets tool by
+opaque asset IDs:
+
+{{ids}}
+
+Some uploaded images may be reference screenshots, while others may be assets
+such as logos, product photos, icons, backgrounds, or illustrations. Decide
+which uploaded images should be used as assets in the generated code.
+
+If you decide one or more uploaded images should be used as assets, call
+save_assets with their asset IDs in the asset_ids list before writing or editing
+code, then use the returned permanent public_url values in the code. Do not
+embed asset IDs, temporary paths, or temporary URLs in the final code. Do not use
+screenshots or reference UI images as page assets unless the user clearly
+intends that. If you decide to use some uploaded images as assets, in your final message
+make sure to mention that concisely.

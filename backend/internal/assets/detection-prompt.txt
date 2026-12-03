@@ -1,0 +1,17 @@
+Locate each requested visual asset in the attached source images.
+
+SOURCE IMAGE MAPPING (image_index must use the 1-based source image number):
+{{source_mapping}}
+
+REQUESTS:
+{{request_json}}
+
+BOUNDING-BOX RULES:
+- Return exactly one detections record per request, retaining each request_id unchanged. Requests are independent and output order is not used for matching.
+- box_2d is [ymin, xmin, ymax, xmax], relative to the selected source image and normalized to the documented 0-1000 range.
+- Return the smallest axis-aligned box that contains the whole visible requested asset. Include every visible edge/pixel of the asset; do not clip it.
+- Exclude surrounding UI: cards, containers, page backgrounds, padding, borders, nearby text, captions, controls, and unrelated shadows. Include one of those only when the description explicitly makes it part of the target.
+- For a photo or illustration, bound the visible media itself, not its card or caption. For a logo/wordmark, include the complete logo only. For a small icon, include the glyph, not its button/container/badge unless requested.
+- Repeated lookalikes are separate instances. Use the description's appearance, location, nearby context, and source image number to choose the one exact occurrence; do not reuse or merge boxes. Give labels distinguishing duplicate instances.
+- If the described occurrence is absent, not uniquely distinguishable, substantially occluded, or cannot be isolated from unrelated UI, return that request_id with image_index=null, box_2d=null, and label=null. Never guess a box, substitute a lookalike, or return the whole screenshot.
+- Return JSON only through the supplied schema. Never return masks, polygons, code fences, or explanatory text.

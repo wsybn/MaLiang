@@ -1,0 +1,137 @@
+[
+  {
+    "name": "create_file",
+    "arguments": {
+      "path": "a",
+      "content": "四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四"
+    },
+    "summary": {
+      "path": "a",
+      "contentLength": 219,
+      "preview": "四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四四..."
+    }
+  },
+  {
+    "name": "edit_file",
+    "arguments": {
+      "edits": [
+        {
+          "old_text": "A",
+          "new_text": "B"
+        }
+      ]
+    },
+    "summary": {
+      "path": "index.html",
+      "edits": [
+        {
+          "old_text": "A",
+          "new_text": "B",
+          "count": null
+        }
+      ]
+    }
+  },
+  {
+    "name": "retrieve_option",
+    "arguments": {
+      "option_number": 1
+    },
+    "summary": {
+      "option_number": 1,
+      "index": null
+    }
+  },
+  {
+    "name": "extract_assets",
+    "arguments": {
+      "asset_descriptions": [
+        "cat",
+        "badge"
+      ]
+    },
+    "summary": {
+      "count": 2,
+      "asset_descriptions": [
+        "cat",
+        "badge"
+      ]
+    }
+  },
+  {
+    "name": "generate_images",
+    "arguments": {
+      "prompts": [
+        "mountain"
+      ]
+    },
+    "summary": {
+      "count": 1,
+      "prompts": [
+        "mountain"
+      ]
+    }
+  },
+  {
+    "name": "remove_backgrounds",
+    "arguments": {
+      "image_urls": [
+        "https://x.test/a.png"
+      ]
+    },
+    "summary": {
+      "count": 1,
+      "image_urls": [
+        "https://x.test/a.png"
+      ]
+    }
+  },
+  {
+    "name": "edit_images",
+    "arguments": {
+      "edits": [
+        {
+          "prompt": "edit",
+          "image_urls": [
+            "a",
+            "b"
+          ]
+        }
+      ]
+    },
+    "summary": {
+      "count": 1,
+      "edits": [
+        {
+          "prompt": "edit",
+          "image_urls": [
+            "a",
+            "b"
+          ],
+          "aspect_ratio": "match_input_image"
+        }
+      ]
+    }
+  },
+  {
+    "name": "save_assets",
+    "arguments": {
+      "asset_ids": [
+        "a1",
+        "a2"
+      ]
+    },
+    "summary": {
+      "count": 2,
+      "asset_ids": [
+        "a1",
+        "a2"
+      ]
+    }
+  },
+  {
+    "name": "screenshot_preview",
+    "arguments": {},
+    "summary": {}
+  }
+]

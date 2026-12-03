@@ -1,0 +1,17 @@
+Find the bounding box for this visual asset:
+
+{{description}}
+
+Images available:
+{{sources}}
+
+Return only JSON with this exact shape:
+{"image_index": 1, "box_2d": [y0, x0, y1, x1], "label": "short label"}
+
+Rules:
+- image_index is 1-based and identifies which input image contains the asset.
+- box_2d uses normalized coordinates from 0 to 1000.
+- box_2d order must be [y0, x0, y1, x1].
+- Crop tightly around the requested asset.
+- If the asset is not visible, return {"image_index": null, "box_2d": null, "label": "not found"}.
+- Return JSON only. No markdown.

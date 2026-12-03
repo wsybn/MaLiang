@@ -1,0 +1,946 @@
+[
+  {
+    "mode": "text",
+    "operation": "create",
+    "credentials": 0,
+    "url": null,
+    "error": "No API key"
+  },
+  {
+    "mode": "text",
+    "operation": "create",
+    "credentials": 0,
+    "url": "https://api.deepseek.com",
+    "error": "No API key"
+  },
+  {
+    "mode": "text",
+    "operation": "create",
+    "credentials": 1,
+    "url": null,
+    "models": [
+      "gpt-5.5 (high thinking)",
+      "gpt-5.5 (low thinking)",
+      "gpt-5.5 (high thinking)",
+      "gpt-5.5 (low thinking)"
+    ]
+  },
+  {
+    "mode": "text",
+    "operation": "create",
+    "credentials": 1,
+    "url": "https://api.deepseek.com",
+    "models": [
+      "deepseek-flash",
+      "deepseek-flash",
+      "deepseek-flash",
+      "deepseek-flash"
+    ]
+  },
+  {
+    "mode": "text",
+    "operation": "create",
+    "credentials": 2,
+    "url": null,
+    "models": [
+      "claude-opus-4-8 (medium effort)",
+      "claude-sonnet-4-6",
+      "claude-opus-4-8 (medium effort)",
+      "claude-sonnet-4-6"
+    ]
+  },
+  {
+    "mode": "text",
+    "operation": "create",
+    "credentials": 2,
+    "url": "https://api.deepseek.com",
+    "models": [
+      "claude-opus-4-8 (medium effort)",
+      "claude-sonnet-4-6",
+      "claude-opus-4-8 (medium effort)",
+      "claude-sonnet-4-6"
+    ]
+  },
+  {
+    "mode": "text",
+    "operation": "create",
+    "credentials": 3,
+    "url": null,
+    "models": [
+      "claude-opus-4-8 (medium effort)",
+      "gpt-5.5 (high thinking)",
+      "gpt-5.5 (low thinking)",
+      "claude-opus-4-8 (medium effort)"
+    ]
+  },
+  {
+    "mode": "text",
+    "operation": "create",
+    "credentials": 3,
+    "url": "https://api.deepseek.com",
+    "models": [
+      "claude-opus-4-8 (medium effort)",
+      "deepseek-flash",
+      "deepseek-flash",
+      "claude-opus-4-8 (medium effort)"
+    ]
+  },
+  {
+    "mode": "text",
+    "operation": "create",
+    "credentials": 4,
+    "url": null,
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (low thinking)",
+      "gemini-3-flash-preview (high thinking)",
+      "gemini-3.1-pro-preview (high thinking)"
+    ]
+  },
+  {
+    "mode": "text",
+    "operation": "create",
+    "credentials": 4,
+    "url": "https://api.deepseek.com",
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (low thinking)",
+      "gemini-3-flash-preview (high thinking)",
+      "gemini-3.1-pro-preview (high thinking)"
+    ]
+  },
+  {
+    "mode": "text",
+    "operation": "create",
+    "credentials": 5,
+    "url": null,
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (low thinking)",
+      "gpt-5.5 (high thinking)",
+      "gpt-5.5 (low thinking)"
+    ]
+  },
+  {
+    "mode": "text",
+    "operation": "create",
+    "credentials": 5,
+    "url": "https://api.deepseek.com",
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (low thinking)",
+      "deepseek-flash",
+      "deepseek-flash"
+    ]
+  },
+  {
+    "mode": "text",
+    "operation": "create",
+    "credentials": 6,
+    "url": null,
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (low thinking)",
+      "claude-opus-4-8 (medium effort)",
+      "gemini-3-flash-preview (high thinking)"
+    ]
+  },
+  {
+    "mode": "text",
+    "operation": "create",
+    "credentials": 6,
+    "url": "https://api.deepseek.com",
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (low thinking)",
+      "claude-opus-4-8 (medium effort)",
+      "gemini-3-flash-preview (high thinking)"
+    ]
+  },
+  {
+    "mode": "text",
+    "operation": "create",
+    "credentials": 7,
+    "url": null,
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gpt-5.6-sol (high thinking)",
+      "claude-opus-5 (high effort)",
+      "gemini-3.1-pro-preview (low thinking)"
+    ]
+  },
+  {
+    "mode": "text",
+    "operation": "create",
+    "credentials": 7,
+    "url": "https://api.deepseek.com",
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "deepseek-flash",
+      "claude-opus-5 (high effort)",
+      "gemini-3.1-pro-preview (low thinking)"
+    ]
+  },
+  {
+    "mode": "text",
+    "operation": "update",
+    "credentials": 0,
+    "url": null,
+    "error": "No API key"
+  },
+  {
+    "mode": "text",
+    "operation": "update",
+    "credentials": 0,
+    "url": "https://api.deepseek.com",
+    "error": "No API key"
+  },
+  {
+    "mode": "text",
+    "operation": "update",
+    "credentials": 1,
+    "url": null,
+    "models": [
+      "gpt-5.5 (high thinking)",
+      "gpt-5.5 (low thinking)"
+    ]
+  },
+  {
+    "mode": "text",
+    "operation": "update",
+    "credentials": 1,
+    "url": "https://api.deepseek.com",
+    "models": [
+      "deepseek-flash",
+      "deepseek-flash"
+    ]
+  },
+  {
+    "mode": "text",
+    "operation": "update",
+    "credentials": 2,
+    "url": null,
+    "models": [
+      "claude-opus-4-8 (medium effort)",
+      "claude-sonnet-4-6"
+    ]
+  },
+  {
+    "mode": "text",
+    "operation": "update",
+    "credentials": 2,
+    "url": "https://api.deepseek.com",
+    "models": [
+      "claude-opus-4-8 (medium effort)",
+      "claude-sonnet-4-6"
+    ]
+  },
+  {
+    "mode": "text",
+    "operation": "update",
+    "credentials": 3,
+    "url": null,
+    "models": [
+      "claude-opus-4-8 (medium effort)",
+      "gpt-5.5 (high thinking)"
+    ]
+  },
+  {
+    "mode": "text",
+    "operation": "update",
+    "credentials": 3,
+    "url": "https://api.deepseek.com",
+    "models": [
+      "claude-opus-4-8 (medium effort)",
+      "deepseek-flash"
+    ]
+  },
+  {
+    "mode": "text",
+    "operation": "update",
+    "credentials": 4,
+    "url": null,
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (low thinking)"
+    ]
+  },
+  {
+    "mode": "text",
+    "operation": "update",
+    "credentials": 4,
+    "url": "https://api.deepseek.com",
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (low thinking)"
+    ]
+  },
+  {
+    "mode": "text",
+    "operation": "update",
+    "credentials": 5,
+    "url": null,
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (low thinking)"
+    ]
+  },
+  {
+    "mode": "text",
+    "operation": "update",
+    "credentials": 5,
+    "url": "https://api.deepseek.com",
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (low thinking)"
+    ]
+  },
+  {
+    "mode": "text",
+    "operation": "update",
+    "credentials": 6,
+    "url": null,
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (low thinking)"
+    ]
+  },
+  {
+    "mode": "text",
+    "operation": "update",
+    "credentials": 6,
+    "url": "https://api.deepseek.com",
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (low thinking)"
+    ]
+  },
+  {
+    "mode": "text",
+    "operation": "update",
+    "credentials": 7,
+    "url": null,
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gpt-6.1-sol (low thinking)"
+    ]
+  },
+  {
+    "mode": "text",
+    "operation": "update",
+    "credentials": 7,
+    "url": "https://api.deepseek.com",
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "deepseek-flash"
+    ]
+  },
+  {
+    "mode": "image",
+    "operation": "create",
+    "credentials": 0,
+    "url": null,
+    "error": "No API key"
+  },
+  {
+    "mode": "image",
+    "operation": "create",
+    "credentials": 0,
+    "url": "https://api.deepseek.com",
+    "error": "No API key"
+  },
+  {
+    "mode": "image",
+    "operation": "create",
+    "credentials": 1,
+    "url": null,
+    "models": [
+      "gpt-5.5 (high thinking)",
+      "gpt-5.5 (low thinking)",
+      "gpt-5.5 (high thinking)",
+      "gpt-5.5 (low thinking)"
+    ]
+  },
+  {
+    "mode": "image",
+    "operation": "create",
+    "credentials": 1,
+    "url": "https://api.deepseek.com",
+    "models": [
+      "deepseek-flash",
+      "deepseek-flash",
+      "deepseek-flash",
+      "deepseek-flash"
+    ]
+  },
+  {
+    "mode": "image",
+    "operation": "create",
+    "credentials": 2,
+    "url": null,
+    "models": [
+      "claude-opus-4-8 (medium effort)",
+      "claude-sonnet-4-6",
+      "claude-opus-4-8 (medium effort)",
+      "claude-sonnet-4-6"
+    ]
+  },
+  {
+    "mode": "image",
+    "operation": "create",
+    "credentials": 2,
+    "url": "https://api.deepseek.com",
+    "models": [
+      "claude-opus-4-8 (medium effort)",
+      "claude-sonnet-4-6",
+      "claude-opus-4-8 (medium effort)",
+      "claude-sonnet-4-6"
+    ]
+  },
+  {
+    "mode": "image",
+    "operation": "create",
+    "credentials": 3,
+    "url": null,
+    "models": [
+      "claude-opus-4-8 (medium effort)",
+      "gpt-5.5 (high thinking)",
+      "gpt-5.5 (low thinking)",
+      "claude-opus-4-8 (medium effort)"
+    ]
+  },
+  {
+    "mode": "image",
+    "operation": "create",
+    "credentials": 3,
+    "url": "https://api.deepseek.com",
+    "models": [
+      "claude-opus-4-8 (medium effort)",
+      "deepseek-flash",
+      "deepseek-flash",
+      "claude-opus-4-8 (medium effort)"
+    ]
+  },
+  {
+    "mode": "image",
+    "operation": "create",
+    "credentials": 4,
+    "url": null,
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (low thinking)",
+      "gemini-3-flash-preview (high thinking)",
+      "gemini-3.1-pro-preview (high thinking)"
+    ]
+  },
+  {
+    "mode": "image",
+    "operation": "create",
+    "credentials": 4,
+    "url": "https://api.deepseek.com",
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (low thinking)",
+      "gemini-3-flash-preview (high thinking)",
+      "gemini-3.1-pro-preview (high thinking)"
+    ]
+  },
+  {
+    "mode": "image",
+    "operation": "create",
+    "credentials": 5,
+    "url": null,
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (low thinking)",
+      "gpt-5.5 (high thinking)",
+      "gpt-5.5 (low thinking)"
+    ]
+  },
+  {
+    "mode": "image",
+    "operation": "create",
+    "credentials": 5,
+    "url": "https://api.deepseek.com",
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (low thinking)",
+      "deepseek-flash",
+      "deepseek-flash"
+    ]
+  },
+  {
+    "mode": "image",
+    "operation": "create",
+    "credentials": 6,
+    "url": null,
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (low thinking)",
+      "claude-opus-4-8 (medium effort)",
+      "gemini-3-flash-preview (high thinking)"
+    ]
+  },
+  {
+    "mode": "image",
+    "operation": "create",
+    "credentials": 6,
+    "url": "https://api.deepseek.com",
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (low thinking)",
+      "claude-opus-4-8 (medium effort)",
+      "gemini-3-flash-preview (high thinking)"
+    ]
+  },
+  {
+    "mode": "image",
+    "operation": "create",
+    "credentials": 7,
+    "url": null,
+    "models": [
+      "claude-opus-5-5 (medium effort)",
+      "gemini-3-flash-preview (high thinking)",
+      "claude-opus-5-5 (xhigh effort)",
+      "gpt-6.1-sol (high thinking)"
+    ]
+  },
+  {
+    "mode": "image",
+    "operation": "create",
+    "credentials": 7,
+    "url": "https://api.deepseek.com",
+    "models": [
+      "claude-opus-5-5 (medium effort)",
+      "gemini-3-flash-preview (high thinking)",
+      "claude-opus-5-5 (xhigh effort)",
+      "deepseek-flash"
+    ]
+  },
+  {
+    "mode": "image",
+    "operation": "update",
+    "credentials": 0,
+    "url": null,
+    "error": "No API key"
+  },
+  {
+    "mode": "image",
+    "operation": "update",
+    "credentials": 0,
+    "url": "https://api.deepseek.com",
+    "error": "No API key"
+  },
+  {
+    "mode": "image",
+    "operation": "update",
+    "credentials": 1,
+    "url": null,
+    "models": [
+      "gpt-5.5 (high thinking)",
+      "gpt-5.5 (low thinking)"
+    ]
+  },
+  {
+    "mode": "image",
+    "operation": "update",
+    "credentials": 1,
+    "url": "https://api.deepseek.com",
+    "models": [
+      "deepseek-flash",
+      "deepseek-flash"
+    ]
+  },
+  {
+    "mode": "image",
+    "operation": "update",
+    "credentials": 2,
+    "url": null,
+    "models": [
+      "claude-opus-4-8 (medium effort)",
+      "claude-sonnet-4-6"
+    ]
+  },
+  {
+    "mode": "image",
+    "operation": "update",
+    "credentials": 2,
+    "url": "https://api.deepseek.com",
+    "models": [
+      "claude-opus-4-8 (medium effort)",
+      "claude-sonnet-4-6"
+    ]
+  },
+  {
+    "mode": "image",
+    "operation": "update",
+    "credentials": 3,
+    "url": null,
+    "models": [
+      "claude-opus-4-8 (medium effort)",
+      "gpt-5.5 (high thinking)"
+    ]
+  },
+  {
+    "mode": "image",
+    "operation": "update",
+    "credentials": 3,
+    "url": "https://api.deepseek.com",
+    "models": [
+      "claude-opus-4-8 (medium effort)",
+      "deepseek-flash"
+    ]
+  },
+  {
+    "mode": "image",
+    "operation": "update",
+    "credentials": 4,
+    "url": null,
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (low thinking)"
+    ]
+  },
+  {
+    "mode": "image",
+    "operation": "update",
+    "credentials": 4,
+    "url": "https://api.deepseek.com",
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (low thinking)"
+    ]
+  },
+  {
+    "mode": "image",
+    "operation": "update",
+    "credentials": 5,
+    "url": null,
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (low thinking)"
+    ]
+  },
+  {
+    "mode": "image",
+    "operation": "update",
+    "credentials": 5,
+    "url": "https://api.deepseek.com",
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (low thinking)"
+    ]
+  },
+  {
+    "mode": "image",
+    "operation": "update",
+    "credentials": 6,
+    "url": null,
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (low thinking)"
+    ]
+  },
+  {
+    "mode": "image",
+    "operation": "update",
+    "credentials": 6,
+    "url": "https://api.deepseek.com",
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (low thinking)"
+    ]
+  },
+  {
+    "mode": "image",
+    "operation": "update",
+    "credentials": 7,
+    "url": null,
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gpt-6.1-sol (low thinking)"
+    ]
+  },
+  {
+    "mode": "image",
+    "operation": "update",
+    "credentials": 7,
+    "url": "https://api.deepseek.com",
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "deepseek-flash"
+    ]
+  },
+  {
+    "mode": "video",
+    "operation": "create",
+    "credentials": 0,
+    "url": null,
+    "error": "No API key"
+  },
+  {
+    "mode": "video",
+    "operation": "create",
+    "credentials": 0,
+    "url": "https://api.deepseek.com",
+    "error": "No API key"
+  },
+  {
+    "mode": "video",
+    "operation": "create",
+    "credentials": 1,
+    "url": null,
+    "error": "No API key"
+  },
+  {
+    "mode": "video",
+    "operation": "create",
+    "credentials": 1,
+    "url": "https://api.deepseek.com",
+    "error": "No API key"
+  },
+  {
+    "mode": "video",
+    "operation": "create",
+    "credentials": 2,
+    "url": null,
+    "error": "No API key"
+  },
+  {
+    "mode": "video",
+    "operation": "create",
+    "credentials": 2,
+    "url": "https://api.deepseek.com",
+    "error": "No API key"
+  },
+  {
+    "mode": "video",
+    "operation": "create",
+    "credentials": 3,
+    "url": null,
+    "error": "No API key"
+  },
+  {
+    "mode": "video",
+    "operation": "create",
+    "credentials": 3,
+    "url": "https://api.deepseek.com",
+    "error": "No API key"
+  },
+  {
+    "mode": "video",
+    "operation": "create",
+    "credentials": 4,
+    "url": null,
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (high thinking)"
+    ]
+  },
+  {
+    "mode": "video",
+    "operation": "create",
+    "credentials": 4,
+    "url": "https://api.deepseek.com",
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (high thinking)"
+    ]
+  },
+  {
+    "mode": "video",
+    "operation": "create",
+    "credentials": 5,
+    "url": null,
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (high thinking)"
+    ]
+  },
+  {
+    "mode": "video",
+    "operation": "create",
+    "credentials": 5,
+    "url": "https://api.deepseek.com",
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (high thinking)"
+    ]
+  },
+  {
+    "mode": "video",
+    "operation": "create",
+    "credentials": 6,
+    "url": null,
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (high thinking)"
+    ]
+  },
+  {
+    "mode": "video",
+    "operation": "create",
+    "credentials": 6,
+    "url": "https://api.deepseek.com",
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (high thinking)"
+    ]
+  },
+  {
+    "mode": "video",
+    "operation": "create",
+    "credentials": 7,
+    "url": null,
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (high thinking)"
+    ]
+  },
+  {
+    "mode": "video",
+    "operation": "create",
+    "credentials": 7,
+    "url": "https://api.deepseek.com",
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (high thinking)"
+    ]
+  },
+  {
+    "mode": "video",
+    "operation": "update",
+    "credentials": 0,
+    "url": null,
+    "error": "No API key"
+  },
+  {
+    "mode": "video",
+    "operation": "update",
+    "credentials": 0,
+    "url": "https://api.deepseek.com",
+    "error": "No API key"
+  },
+  {
+    "mode": "video",
+    "operation": "update",
+    "credentials": 1,
+    "url": null,
+    "error": "No API key"
+  },
+  {
+    "mode": "video",
+    "operation": "update",
+    "credentials": 1,
+    "url": "https://api.deepseek.com",
+    "error": "No API key"
+  },
+  {
+    "mode": "video",
+    "operation": "update",
+    "credentials": 2,
+    "url": null,
+    "error": "No API key"
+  },
+  {
+    "mode": "video",
+    "operation": "update",
+    "credentials": 2,
+    "url": "https://api.deepseek.com",
+    "error": "No API key"
+  },
+  {
+    "mode": "video",
+    "operation": "update",
+    "credentials": 3,
+    "url": null,
+    "error": "No API key"
+  },
+  {
+    "mode": "video",
+    "operation": "update",
+    "credentials": 3,
+    "url": "https://api.deepseek.com",
+    "error": "No API key"
+  },
+  {
+    "mode": "video",
+    "operation": "update",
+    "credentials": 4,
+    "url": null,
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (high thinking)"
+    ]
+  },
+  {
+    "mode": "video",
+    "operation": "update",
+    "credentials": 4,
+    "url": "https://api.deepseek.com",
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (high thinking)"
+    ]
+  },
+  {
+    "mode": "video",
+    "operation": "update",
+    "credentials": 5,
+    "url": null,
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (high thinking)"
+    ]
+  },
+  {
+    "mode": "video",
+    "operation": "update",
+    "credentials": 5,
+    "url": "https://api.deepseek.com",
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (high thinking)"
+    ]
+  },
+  {
+    "mode": "video",
+    "operation": "update",
+    "credentials": 6,
+    "url": null,
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (high thinking)"
+    ]
+  },
+  {
+    "mode": "video",
+    "operation": "update",
+    "credentials": 6,
+    "url": "https://api.deepseek.com",
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (high thinking)"
+    ]
+  },
+  {
+    "mode": "video",
+    "operation": "update",
+    "credentials": 7,
+    "url": null,
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (high thinking)"
+    ]
+  },
+  {
+    "mode": "video",
+    "operation": "update",
+    "credentials": 7,
+    "url": "https://api.deepseek.com",
+    "models": [
+      "gemini-3-flash-preview (minimal thinking)",
+      "gemini-3.1-pro-preview (high thinking)"
+    ]
+  }
+]

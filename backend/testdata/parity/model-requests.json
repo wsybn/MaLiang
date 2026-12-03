@@ -1,0 +1,408 @@
+[
+  {
+    "name": "deepseek-flash",
+    "provider": "openai",
+    "api": "deepseek-flash",
+    "effort": "none",
+    "cost": 0.000942738
+  },
+  {
+    "name": "gpt-5.4-mini (low thinking)",
+    "provider": "openai",
+    "api": "gpt-5.4-mini",
+    "effort": "low",
+    "cost": 0.003039225
+  },
+  {
+    "name": "gpt-5.4-2026-03-05 (no thinking)",
+    "provider": "openai",
+    "api": "gpt-5.4-2026-03-05",
+    "effort": "none",
+    "cost": 0.01013075
+  },
+  {
+    "name": "gpt-5.4-2026-03-05 (low thinking)",
+    "provider": "openai",
+    "api": "gpt-5.4-2026-03-05",
+    "effort": "low",
+    "cost": 0.01013075
+  },
+  {
+    "name": "gpt-5.4-2026-03-05 (medium thinking)",
+    "provider": "openai",
+    "api": "gpt-5.4-2026-03-05",
+    "effort": "medium",
+    "cost": 0.01013075
+  },
+  {
+    "name": "gpt-5.4-2026-03-05 (high thinking)",
+    "provider": "openai",
+    "api": "gpt-5.4-2026-03-05",
+    "effort": "high",
+    "cost": 0.01013075
+  },
+  {
+    "name": "gpt-5.4-2026-03-05 (xhigh thinking)",
+    "provider": "openai",
+    "api": "gpt-5.4-2026-03-05",
+    "effort": "xhigh",
+    "cost": 0.01013075
+  },
+  {
+    "name": "gpt-5.5 (no thinking)",
+    "provider": "openai",
+    "api": "gpt-5.5",
+    "effort": "none",
+    "cost": 0.0202615
+  },
+  {
+    "name": "gpt-5.5 (low thinking)",
+    "provider": "openai",
+    "api": "gpt-5.5",
+    "effort": "low",
+    "cost": 0.0202615
+  },
+  {
+    "name": "gpt-5.5 (medium thinking)",
+    "provider": "openai",
+    "api": "gpt-5.5",
+    "effort": "medium",
+    "cost": 0.0202615
+  },
+  {
+    "name": "gpt-5.5 (high thinking)",
+    "provider": "openai",
+    "api": "gpt-5.5",
+    "effort": "high",
+    "cost": 0.0202615
+  },
+  {
+    "name": "gpt-5.5 (xhigh thinking)",
+    "provider": "openai",
+    "api": "gpt-5.5",
+    "effort": "xhigh",
+    "cost": 0.0202615
+  },
+  {
+    "name": "gpt-5.6-sol (no thinking)",
+    "provider": "openai",
+    "api": "gpt-5.6-sol",
+    "effort": "none",
+    "cost": 0.0144092
+  },
+  {
+    "name": "gpt-5.6-sol (low thinking)",
+    "provider": "openai",
+    "api": "gpt-5.6-sol",
+    "effort": "low",
+    "cost": 0.0144092
+  },
+  {
+    "name": "gpt-5.6-sol (medium thinking)",
+    "provider": "openai",
+    "api": "gpt-5.6-sol",
+    "effort": "medium",
+    "cost": 0.0144092
+  },
+  {
+    "name": "gpt-5.6-sol (high thinking)",
+    "provider": "openai",
+    "api": "gpt-5.6-sol",
+    "effort": "high",
+    "cost": 0.0144092
+  },
+  {
+    "name": "gpt-5.6-sol (xhigh thinking)",
+    "provider": "openai",
+    "api": "gpt-5.6-sol",
+    "effort": "xhigh",
+    "cost": 0.0144092
+  },
+  {
+    "name": "gpt-5.6-sol (max thinking)",
+    "provider": "openai",
+    "api": "gpt-5.6-sol",
+    "effort": "max",
+    "cost": 0.0144092
+  },
+  {
+    "name": "gpt-5.6-terra (low thinking)",
+    "provider": "openai",
+    "api": "gpt-5.6-terra",
+    "effort": "low",
+    "cost": 0.0081046
+  },
+  {
+    "name": "gpt-6.1-sol (low thinking)",
+    "provider": "openai",
+    "api": "gpt-6.1-sol",
+    "effort": "low",
+    "cost": 0.0071923
+  },
+  {
+    "name": "gpt-6.1-sol (medium thinking)",
+    "provider": "openai",
+    "api": "gpt-6.1-sol",
+    "effort": "medium",
+    "cost": 0.0071923
+  },
+  {
+    "name": "gpt-6.1-sol (high thinking)",
+    "provider": "openai",
+    "api": "gpt-6.1-sol",
+    "effort": "high",
+    "cost": 0.0071923
+  },
+  {
+    "name": "gpt-6.1-sol (xhigh thinking)",
+    "provider": "openai",
+    "api": "gpt-6.1-sol",
+    "effort": "xhigh",
+    "cost": 0.0071923
+  },
+  {
+    "name": "gpt-6.1-sol (max thinking)",
+    "provider": "openai",
+    "api": "gpt-6.1-sol",
+    "effort": "max",
+    "cost": 0.0071923
+  },
+  {
+    "name": "claude-sonnet-4-6",
+    "provider": "anthropic",
+    "api": "claude-sonnet-4-6",
+    "effort": "high",
+    "cost": 0.0110169
+  },
+  {
+    "name": "claude-opus-5-5 (low effort)",
+    "provider": "anthropic",
+    "api": "claude-opus-5-5",
+    "effort": "low",
+    "cost": 0.0146646
+  },
+  {
+    "name": "claude-opus-5-5 (medium effort)",
+    "provider": "anthropic",
+    "api": "claude-opus-5-5",
+    "effort": "medium",
+    "cost": 0.0146646
+  },
+  {
+    "name": "claude-opus-5-5 (high effort)",
+    "provider": "anthropic",
+    "api": "claude-opus-5-5",
+    "effort": "high",
+    "cost": 0.0146646
+  },
+  {
+    "name": "claude-opus-5-5 (xhigh effort)",
+    "provider": "anthropic",
+    "api": "claude-opus-5-5",
+    "effort": "xhigh",
+    "cost": 0.0146646
+  },
+  {
+    "name": "claude-opus-5-5 (max effort)",
+    "provider": "anthropic",
+    "api": "claude-opus-5-5",
+    "effort": "max",
+    "cost": 0.0146646
+  },
+  {
+    "name": "claude-opus-5 (low effort)",
+    "provider": "anthropic",
+    "api": "claude-opus-5",
+    "effort": "low",
+    "cost": 0.0183615
+  },
+  {
+    "name": "claude-opus-5 (medium effort)",
+    "provider": "anthropic",
+    "api": "claude-opus-5",
+    "effort": "medium",
+    "cost": 0.0183615
+  },
+  {
+    "name": "claude-opus-5 (high effort)",
+    "provider": "anthropic",
+    "api": "claude-opus-5",
+    "effort": "high",
+    "cost": 0.0183615
+  },
+  {
+    "name": "claude-opus-5 (xhigh effort)",
+    "provider": "anthropic",
+    "api": "claude-opus-5",
+    "effort": "xhigh",
+    "cost": 0.0183615
+  },
+  {
+    "name": "claude-opus-5 (max effort)",
+    "provider": "anthropic",
+    "api": "claude-opus-5",
+    "effort": "max",
+    "cost": 0.0183615
+  },
+  {
+    "name": "claude-opus-4-8 (low effort)",
+    "provider": "anthropic",
+    "api": "claude-opus-4-8",
+    "effort": "low",
+    "cost": 0.0183615
+  },
+  {
+    "name": "claude-opus-4-8 (medium effort)",
+    "provider": "anthropic",
+    "api": "claude-opus-4-8",
+    "effort": "medium",
+    "cost": 0.0183615
+  },
+  {
+    "name": "claude-opus-4-8 (high effort)",
+    "provider": "anthropic",
+    "api": "claude-opus-4-8",
+    "effort": "high",
+    "cost": 0.0183615
+  },
+  {
+    "name": "claude-opus-4-8 (xhigh effort)",
+    "provider": "anthropic",
+    "api": "claude-opus-4-8",
+    "effort": "xhigh",
+    "cost": 0.0183615
+  },
+  {
+    "name": "claude-opus-4-8 (max effort)",
+    "provider": "anthropic",
+    "api": "claude-opus-4-8",
+    "effort": "max",
+    "cost": 0.0183615
+  },
+  {
+    "name": "claude-fable-5 (low effort)",
+    "provider": "anthropic",
+    "api": "claude-fable-5",
+    "effort": "low",
+    "cost": 0.036723
+  },
+  {
+    "name": "claude-fable-5 (medium effort)",
+    "provider": "anthropic",
+    "api": "claude-fable-5",
+    "effort": "medium",
+    "cost": 0.036723
+  },
+  {
+    "name": "claude-fable-5 (high effort)",
+    "provider": "anthropic",
+    "api": "claude-fable-5",
+    "effort": "high",
+    "cost": 0.036723
+  },
+  {
+    "name": "claude-fable-5 (xhigh effort)",
+    "provider": "anthropic",
+    "api": "claude-fable-5",
+    "effort": "xhigh",
+    "cost": 0.036723
+  },
+  {
+    "name": "claude-fable-5 (max effort)",
+    "provider": "anthropic",
+    "api": "claude-fable-5",
+    "effort": "max",
+    "cost": 0.036723
+  },
+  {
+    "name": "gemini-3-flash-preview (high thinking)",
+    "provider": "gemini",
+    "api": "gemini-3-flash-preview",
+    "effort": "high",
+    "cost": 0.00202615
+  },
+  {
+    "name": "gemini-3-flash-preview (minimal thinking)",
+    "provider": "gemini",
+    "api": "gemini-3-flash-preview",
+    "effort": "minimal",
+    "cost": 0.00202615
+  },
+  {
+    "name": "gemini-3.1-pro-preview (high thinking)",
+    "provider": "gemini",
+    "api": "gemini-3.1-pro-preview",
+    "effort": "high",
+    "cost": 0.0081046
+  },
+  {
+    "name": "gemini-3.1-pro-preview (medium thinking)",
+    "provider": "gemini",
+    "api": "gemini-3.1-pro-preview",
+    "effort": "medium",
+    "cost": 0.0081046
+  },
+  {
+    "name": "gemini-3.1-pro-preview (low thinking)",
+    "provider": "gemini",
+    "api": "gemini-3.1-pro-preview",
+    "effort": "low",
+    "cost": 0.0081046
+  },
+  {
+    "name": "gemini-3.5-flash (high thinking)",
+    "provider": "gemini",
+    "api": "gemini-3.5-flash",
+    "effort": "high",
+    "cost": 0.00607845
+  },
+  {
+    "name": "gemini-3.5-flash (medium thinking)",
+    "provider": "gemini",
+    "api": "gemini-3.5-flash",
+    "effort": "medium",
+    "cost": 0.00607845
+  },
+  {
+    "name": "gemini-3.5-flash (low thinking)",
+    "provider": "gemini",
+    "api": "gemini-3.5-flash",
+    "effort": "low",
+    "cost": 0.00607845
+  },
+  {
+    "name": "gemini-3.5-flash (minimal thinking)",
+    "provider": "gemini",
+    "api": "gemini-3.5-flash",
+    "effort": "minimal",
+    "cost": 0.00607845
+  },
+  {
+    "name": "gemini-3.6-flash (high thinking)",
+    "provider": "gemini",
+    "api": "gemini-3.6-flash",
+    "effort": "high",
+    "cost": 0.00540345
+  },
+  {
+    "name": "gemini-3.6-flash (medium thinking)",
+    "provider": "gemini",
+    "api": "gemini-3.6-flash",
+    "effort": "medium",
+    "cost": 0.00540345
+  },
+  {
+    "name": "gemini-3.6-flash (low thinking)",
+    "provider": "gemini",
+    "api": "gemini-3.6-flash",
+    "effort": "low",
+    "cost": 0.00540345
+  },
+  {
+    "name": "gemini-3.6-flash (minimal thinking)",
+    "provider": "gemini",
+    "api": "gemini-3.6-flash",
+    "effort": "minimal",
+    "cost": 0.00540345
+  }
+]
